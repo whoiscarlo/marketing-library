@@ -191,6 +191,14 @@ Every note, grouped by who made the original.
 
 - [The Problem of the Problem](library/copywriting/The%20Problem%20of%20the%20Problem%20-%20Larry%20McEnerney.md) (Larry McEnerney)
 
+## Lenny's Podcast (1)
+
+- [If Viral Features Always Fade, What Actually Makes a Product Spread?](library/product-growth/If%20Viral%20Features%20Always%20Fade%2C%20What%20Actually%20Makes%20a%20Product%20Spread.md) (Lenny's Podcast, 1 h 25 min) · [source](https://www.youtube.com/watch?v=0igjSRZyX-w)
+
+## Lubo Smid Podcast (1)
+
+- [How Do You Make a Product People Open Every Single Day?](library/product-growth/How%20Do%20You%20Make%20a%20Product%20People%20Open%20Every%20Single%20Day.md) (Lubo Smid Podcast, 53 min 8 s) · [source](https://www.youtube.com/watch?v=oVvdXt9Gn-E)
+
 ## Madeleine Elfenbein (1)
 
 - [Guide to Writing, Revising, and Submitting Essays](library/copywriting/Guide%20to%20Writing%2C%20Revising%20and%20Submitting%20Essays%20-%20Madeleine%20Elfenbein.md) (Madeleine Elfenbein)
@@ -250,6 +258,10 @@ Every note, grouped by who made the original.
 ## William Zinsser (1)
 
 - [On Writing Well](library/copywriting/On%20Writing%20Well%20-%20William%20Zinsser.md) (William Zinsser)
+
+## a16z (1)
+
+- [Why Do Points and Badges Not Make Software Fun?](library/product-growth/Why%20Do%20Points%20and%20Badges%20Not%20Make%20Software%20Fun.md) (a16z, 16 min 3 s) · [source](https://www.youtube.com/watch?v=zaxAdRlyZQ8)
 
 ## iThemes Media (1)
 

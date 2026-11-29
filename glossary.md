@@ -188,3 +188,21 @@ A quick way to find a price by asking target customers four questions: at what p
 
 - **From the video:** "if you have a premium position, the question that supports that is the third question."
 - **Example:** 100 early users answer. The median "getting expensive, but I would still buy" price is $29 a month and the median "bargain" price is $15. A premium product picks about $29 (Superhuman rounded to $30); a value product picks about $15.
+
+### Intrinsic motivation
+Doing something because the activity itself is satisfying, not to earn a reward. Its opposite, extrinsic motivation, is doing it for points, prizes or pay. Adding rewards to a task people already enjoy can lower how much they do it on their own.
+
+- **From the video:** "With intrinsic motivation, we do things because we find them inherently satisfying and interesting."
+- **Example:** in a Stanford study, children who liked drawing were promised a certificate for drawing. Afterwards they spent 8% of their free time drawing, against 17% for children who were never offered one.
+
+### Viral factor
+How many new users each user brings in through a sharing feature, on average (also called the K factor). Above 1, the product would keep growing on its own; below 1, each round of invites is smaller than the last and the growth fades out.
+
+- **From the video:** "no app has sustained a viral factor of greater than one for any real period of time. Even Facebook, in its heyday, had a viral factor of about 0.7."
+- **Example:** 1,000 users with a viral factor of 0.4 bring in 400, who bring in 160, then 64. The total levels off near 1,667 users, not an endless climb.
+
+### Single decisive reason (SDR)
+A test for any important decision: name one reason that would justify it on its own. If no single reason is strong enough, a list of weak ones usually is not either.
+
+- **From the video:** "for important decisions, you should be able to identify one reason that on its own supports the decision."
+- **Example:** a team wants to build a feature for five reasons. Asked "if only this one were true, would we still build it?", they say yes to only one: three large customers will leave without it. That is the SDR. If they had said no to all five, the feature should wait.

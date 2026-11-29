@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (104)
+## Videos (105)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [My Clinic Needs More Patients. How Should I Advertise?](library/ads-and-lead-gen/My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
@@ -78,6 +78,7 @@ Every note, grouped by what kind of content it came from.
 - [How TikTok Uses 25 On-Device Models to Keep You Scrolling](library/product-growth/How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
 - [How Tinder Scores Your Photos and Sells Your Popularity](library/product-growth/How%20Tinder%20Scores%20Your%20Photos%20and%20Sells%20Your%20Popularity.md) (App teardown creator (unnamed), 1 min 18 s)
 - [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
+- [Why Do Points and Badges Not Make Software Fun?](library/product-growth/Why%20Do%20Points%20and%20Badges%20Not%20Make%20Software%20Fun.md) (a16z, 16 min 3 s) · [source](https://www.youtube.com/watch?v=zaxAdRlyZQ8)
 - [Can You Sell Big Offers Without a Sales Team?](library/sales/Can%20You%20Sell%20Big%20Offers%20Without%20a%20Sales%20Team.md) (Alex Hormozi, 5 min 4 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=248s)
 - [How Do I Break Into Enterprise Sales With a Team of Three?](library/sales/How%20Do%20I%20Break%20Into%20Enterprise%20Sales%20With%20a%20Team%20of%20Three.md) (Alex Hormozi, 5 min 31 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=3689s)
 - [How Do I Find Out What the Other Side Really Wants?](library/sales/How%20Do%20I%20Find%20Out%20What%20the%20Other%20Side%20Really%20Wants.md) (Alex Hormozi, 2 min 48 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=2282s)
@@ -111,11 +112,13 @@ Every note, grouped by what kind of content it came from.
 - [We Do $3.5M a Year. How Do I Break the Glass Ceiling?](library/scaling-and-ops/We%20Do%20%243.5M%20a%20Year.%20How%20Do%20I%20Break%20the%20Glass%20Ceiling.md) (Alex Hormozi, 10 min 7 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=1341s)
 - [We'll Do $80M This Year but Margins Fell to 2%. Should We Keep Scaling?](library/scaling-and-ops/We%27ll%20Do%20%2480M%20This%20Year%20but%20Margins%20Fell%20to%202%25.%20Should%20We%20Keep%20Scaling.md) (Alex Hormozi, 3 min 37 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=840s)
 
-## Podcasts (5)
+## Podcasts (7)
 
 - [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
 - [How Do You Get College Students to Pay $129 a Year for an App?](library/offers-and-pricing/How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
 - [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
+- [How Do You Make a Product People Open Every Single Day?](library/product-growth/How%20Do%20You%20Make%20a%20Product%20People%20Open%20Every%20Single%20Day.md) (Lubo Smid Podcast, 53 min 8 s) · [source](https://www.youtube.com/watch?v=oVvdXt9Gn-E)
+- [If Viral Features Always Fade, What Actually Makes a Product Spread?](library/product-growth/If%20Viral%20Features%20Always%20Fade%2C%20What%20Actually%20Makes%20a%20Product%20Spread.md) (Lenny's Podcast, 1 h 25 min) · [source](https://www.youtube.com/watch?v=0igjSRZyX-w)
 - [How Does a Founder Hand Off Onboarding Without Losing Quality?](library/scaling-and-ops/How%20Does%20a%20Founder%20Hand%20Off%20Onboarding%20Without%20Losing%20Quality.md) (NFX, 22 min 50 s) · [source](https://www.youtube.com/watch?v=ZZVq3Pdz23c)
 - [What Are Acquirers Really Buying When They Buy a Startup?](library/scaling-and-ops/What%20Are%20Acquirers%20Really%20Buying%20When%20They%20Buy%20a%20Startup.md) (Founders in Arms (Immad Akhund and Raj Suri), 49 min 8 s) · [source](https://www.youtube.com/watch?v=JRqlJ8MeApc)
 
