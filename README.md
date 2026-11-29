@@ -1,6 +1,6 @@
 # Marketing Library
 
-Summaries of the marketing and sales videos, books, articles and audio we study: 132 notes in 9 themes.
+Summaries of the marketing and sales videos, books, articles and audio we study: 133 notes in 9 themes.
 Each note has a summary, the key takeaways, the one lesson, and how to apply it, with a link to the original where there is one.
 
 - Browse by [format](by-format.md) (videos, books, articles, audio) or by [author](by-author.md).
@@ -9,7 +9,7 @@ Each note has a summary, the key takeaways, the one lesson, and how to apply it,
 
 ## Themes
 
-- [Offers and Pricing](library/offers-and-pricing/README.md) (24): What to sell, what to charge, free offers, upsells, guarantees and money models.
+- [Offers and Pricing](library/offers-and-pricing/README.md) (25): What to sell, what to charge, free offers, upsells, guarantees and money models.
 - [Sales](library/sales/README.md) (15): Closing, negotiation, sales calls, enterprise deals and sales teams.
 - [Ads and Lead Generation](library/ads-and-lead-gen/README.md) (14): Paid ads, funnels, cold outreach, referrals, affiliates and getting leads.
 - [Content and Social](library/content-and-social/README.md) (6): Organic content, social media, email newsletters and giving value before selling.

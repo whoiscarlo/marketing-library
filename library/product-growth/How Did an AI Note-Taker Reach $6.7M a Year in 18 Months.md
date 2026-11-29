@@ -4,7 +4,7 @@ format: podcast
 author: Superwall
 source: https://www.youtube.com/watch?v=E_4gRy4O03w
 length: 52 min 20 s
-speakers: Brett Bauman and Zach (co-founders of Coconote, both ex-Loom), Joseph Choi (host, Superwall podcast)
+speakers: Brett Bauman and Zack Hargett (co-founders of Coconote, both ex-Loom), Joseph Choi (host, Superwall podcast)
 tags: [mobile-apps, ugc, short-form-video, onboarding, paywall, churn, creators, acquisition]
 ---
 
@@ -12,7 +12,7 @@ tags: [mobile-apps, ugc, short-form-video, onboarding, paywall, churn, creators,
 
 ## Summary
 
-Brett and Zach built Coconote, an app that records a lecture and turns it into notes and study material, mostly for college students. Both had worked at Loom, Zach in product and design and Brett as an iOS engineer. They grew it on short-form video, kept the team small, never raised money, and sold it to Quizlet about 18 months after launch.
+Brett and Zack built Coconote, an app that records a lecture and turns it into notes and study material, mostly for college students. Both had worked at Loom, Zack in product and design and Brett as an iOS engineer. They grew it on short-form video, kept the team small, never raised money, and sold it to Quizlet about 18 months after launch.
 
 | Metric | Value (their numbers) |
 |---|---|
@@ -31,7 +31,7 @@ How they grew:
 1. **Frame the product as a fix for a real problem, not a toy.** The brain rot videos reached a younger audience with less money who saw a novelty. The lecture videos reached students with a real study problem.
 2. **A simple hook plus a demo works early.** While the idea of an AI note-taker was still new, a shock hook and a quick product demo was enough. That stops working as the market fills with copies.
 3. **Screens made only for creators.** Creators had access to extra eye-catching screens (a big rainbow sound wave, the app name in huge text) that the normal app does not show.
-4. **A small team of marketers, not influencers.** Creators were found through student job sites, DMs, email and referrals. Zach once recruited his online Spanish tutor, who became one of their best creators. Zach interviews every creator and decides in 15 to 30 minutes.
+4. **A small team of marketers, not influencers.** Creators were found through student job sites, DMs, email and referrals. Zack once recruited his online Spanish tutor, who became one of their best creators. Zack interviews every creator and decides in 15 to 30 minutes.
 5. **A three level test for creators.** First, do they want to win (show up on time, camera on, active in Slack). Second, can they study other videos and tell why one went viral, even with the view count hidden. Third, can they invent their own formats and trends.
 6. **Creators sit with the product team.** They are in Slack with the engineers, give product feedback and ask for the creator-only screens.
 7. **Say back what users say.** The first App Store screenshot says the app is great for ADHD because users kept telling them that. Videos and the store page use the same message.

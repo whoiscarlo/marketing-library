@@ -10,6 +10,7 @@ What to sell, what to charge, free offers, upsells, guarantees and money models.
 - [Are My Best Upsell Ideas Scammy?](Are%20My%20Best%20Upsell%20Ideas%20Scammy.md) (Alex Hormozi, 2 min 24 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=710s)
 - [Create One Killer Offer](Create%20One%20Killer%20Offer%20-%20Tim%20Luong.md) (Tim Luong)
 - [Government Caps My Prices. How Do I Grow Margin?](Government%20Caps%20My%20Prices.%20How%20Do%20I%20Grow%20Margin.md) (Alex Hormozi, 4 min 3 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=3113s)
+- [How Do You Get College Students to Pay $129 a Year for an App?](How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
 - [I Built the Best Free Offer I've Ever Made. Why Am I Terrified?](I%20Built%20the%20Best%20Free%20Offer%20I%27ve%20Ever%20Made.%20Why%20Am%20I%20Terrified.md) (Alex Hormozi, 13 min 11 s) · [source](https://www.youtube.com/watch?v=2J2KFMxEN-A&t=0s)
 - [My Niche Software Has Zero Revenue. How Should I Price It?](My%20Niche%20Software%20Has%20Zero%20Revenue.%20How%20Should%20I%20Price%20It.md) (Alex Hormozi, 8 min 3 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=2630s)
 - [What Do All 12 of Hormozi's $100M Playbooks Actually Teach?](What%20Do%20All%2012%20of%20Hormozi%27s%20%24100M%20Playbooks%20Actually%20Teach.md) (Alex Hormozi, 41 min 0 s) · [source](https://www.youtube.com/watch?v=m4k9cXN8fbw&t=0s)
