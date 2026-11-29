@@ -85,8 +85,9 @@ Every note, grouped by who made the original.
 - [We Do $3.5M a Year. How Do I Break the Glass Ceiling?](library/scaling-and-ops/We%20Do%20%243.5M%20a%20Year.%20How%20Do%20I%20Break%20the%20Glass%20Ceiling.md) (Alex Hormozi, 10 min 7 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=1341s)
 - [We'll Do $80M This Year but Margins Fell to 2%. Should We Keep Scaling?](library/scaling-and-ops/We%27ll%20Do%20%2480M%20This%20Year%20but%20Margins%20Fell%20to%202%25.%20Should%20We%20Keep%20Scaling.md) (Alex Hormozi, 3 min 37 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=840s)
 
-## App teardown creator (unnamed) (7)
+## App teardown creator (unnamed) (8)
 
+- [App Reverse Engineering Keywords](library/product-growth/App%20Reverse%20Engineering%20Keywords.md) (App teardown creator (unnamed))
 - [How Block Blast Rigs the Game to Sell Ads](library/product-growth/How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
 - [How Candy Crush Decides How Close You Get to Winning](library/product-growth/How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
 - [How Dicero Sends Five Purchase Signals for One Sale](library/product-growth/How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)

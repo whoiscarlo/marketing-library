@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (101)
+## Videos (102)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [My Clinic Needs More Patients. How Should I Advertise?](library/ads-and-lead-gen/My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
@@ -67,6 +67,7 @@ Every note, grouped by what kind of content it came from.
 - [What Do All 12 of Hormozi's $100M Playbooks Actually Teach?](library/offers-and-pricing/What%20Do%20All%2012%20of%20Hormozi%27s%20%24100M%20Playbooks%20Actually%20Teach.md) (Alex Hormozi, 41 min 0 s) · [source](https://www.youtube.com/watch?v=m4k9cXN8fbw&t=0s)
 - [What's the Best Offer to Get Wedding Photographer Clients?](library/offers-and-pricing/What%27s%20the%20Best%20Offer%20to%20Get%20Wedding%20Photographer%20Clients.md) (Alex Hormozi, 1 min 0 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=2450s)
 - [Why Offer Three Prices Instead of One?](library/offers-and-pricing/Why%20Offer%20Three%20Prices%20Instead%20of%20One.md) (The Copywriting Course, 11 min 13 s) · [source](https://www.youtube.com/watch?v=RMSx9dEXMhg&t=0s)
+- [App Reverse Engineering Keywords](library/product-growth/App%20Reverse%20Engineering%20Keywords.md) (App teardown creator (unnamed))
 - [How Block Blast Rigs the Game to Sell Ads](library/product-growth/How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
 - [How Candy Crush Decides How Close You Get to Winning](library/product-growth/How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
 - [How Dicero Sends Five Purchase Signals for One Sale](library/product-growth/How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)

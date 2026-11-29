@@ -4,6 +4,7 @@ How apps and games keep users, price, and make money, learned by taking them apa
 
 [Back to the library](../../README.md)
 
+- [App Reverse Engineering Keywords](App%20Reverse%20Engineering%20Keywords.md) (App teardown creator (unnamed))
 - [How Block Blast Rigs the Game to Sell Ads](How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
 - [How Candy Crush Decides How Close You Get to Winning](How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
 - [How Dicero Sends Five Purchase Signals for One Sale](How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)
