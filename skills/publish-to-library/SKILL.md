@@ -7,27 +7,29 @@ description: Use when new or edited notes in the marketing library repo are read
 
 Commit and push finished notes in the marketing library repo. One script does the whole job, so the indexes and the safety cleaning never get skipped.
 
-Repo root below: `LIB` (on the owner's Mac: `/Users/darknyte/code/APPS/marketing-library`).
+Repo root below: `LIB`, the folder that holds `scripts/library.py`.
 
 ## Steps
 
-1. `git -C LIB status --short` to see what changed. If a change is not a note you or the user made (another session, a stray file), ask before publishing it.
-2. `python3 LIB/scripts/library.py check`. Fix every note it lists, then run it again until it prints nothing.
-3. `python3 LIB/scripts/library.py publish`. Add `--message "docs: ..."` to set the commit subject; the default names the new notes.
+1. `git -C LIB switch main`. Publish runs only on `main`.
+2. `python3 LIB/scripts/library.py check`. Fix every file it lists, then run it again until it prints nothing.
+3. `python3 LIB/scripts/library.py publish`. Add `--message "docs: ..."` to set the commit subject; the default names the changed notes.
 
-`publish` does this, in order:
+`publish` does this, in order, and stops with a message at the first thing that is wrong:
 
-- **Cleans** every note: removes `## Transcript` sections, frontmatter lines with local file paths, and Obsidian `[[links]]` (glossary links become real links).
-- **Checks** every note again and stops if any is not ready.
+- **Refuses** if the checkout is not on `main`, or if any file other than a note, `glossary.md` or the index pages has changed. Work files (transcripts, PDFs, videos) must leave the repo; code changes go on a branch for review.
+- **Pulls** the latest `main` from GitHub, so the index includes everyone's notes.
+- **Cleans** every note and the glossary: removes transcript sections, frontmatter fields outside the public list, local `source` paths, image embeds and Obsidian `[[links]]` (glossary links become real links).
+- **Checks** the cleaned files and stops if any is not ready.
 - **Rebuilds** `README.md`, `by-format.md`, `by-author.md` and each theme's `README.md`.
-- **Commits** everything, pulls with rebase, and pushes to `main`.
+- **Commits** only notes, the glossary and the index pages, then **pushes** to `origin main`. If an earlier push failed, this run pushes that commit too.
 
 ## Rules
 
 - Never commit notes by hand with `git commit`. The indexes go stale and the cleaning is skipped.
-- Changes to `scripts/` or `skills/` are code, not notes: commit those on a branch and get them reviewed before they reach `main`.
-- If `pull --rebase` hits a conflict, stop and show the user the conflicting files. Do not force-push.
-- "Nothing to publish" means GitHub already has everything. Say so plainly.
+- Changes to `scripts/`, `skills/` or `.gitignore` are code: commit them on a branch and get them reviewed before they reach `main`.
+- If the pull hits a conflict, stop and show the user the conflicting files. Do not force-push.
+- "Nothing to publish" means GitHub already has every note. Say so plainly.
 
 ## Report
 

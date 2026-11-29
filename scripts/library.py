@@ -5,13 +5,12 @@
     python3 scripts/library.py publish   check, clean, index, commit and push to GitHub
 """
 import argparse
-import subprocess
 import sys
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
-from notes import clean_note, metadata, problems
+from notes import clean_note, metadata, note_problems, problems
 
 ROOT = Path(__file__).resolve().parent.parent
 LIBRARY = ROOT / "library"
@@ -126,12 +125,29 @@ def root_readme(theme_dirs):
     return "\n".join(lines + [""])
 
 
+def publishable_files():
+    """Every file that cleaning and checking cover: the notes and the glossary."""
+    glossary = ROOT / "glossary.md"
+    return [*all_notes(), *([glossary] if glossary.exists() else [])]
+
+
 def clean_all():
-    for path in [*all_notes(), ROOT / "glossary.md"]:
+    for path in publishable_files():
         text = path.read_text(errors="replace")
         cleaned = clean_note(text, glossary_link(path))
         if cleaned != text:
             path.write_text(cleaned)
+
+
+def file_problems(path):
+    """Check the cleaned text, so check and publish judge exactly what goes public."""
+    cleaned = clean_note(path.read_text(errors="replace"), glossary_link(path))
+    if path.parent == ROOT:
+        return problems(path, cleaned)
+    found = note_problems(path, cleaned)
+    if path.parent == LIBRARY:
+        found.append("is not inside a theme folder")
+    return found
 
 
 def build_index():
@@ -150,48 +166,17 @@ def build_index():
 
 
 def report_problems():
-    """Print every note that is not ready. Returns True when all notes are ready."""
-    bad = {path: found for path in all_notes() if (found := problems(path, path.read_text(errors="replace")))}
+    """Print every file that is not ready. Returns True when all are ready."""
+    bad = {path: found for path in publishable_files() if (found := file_problems(path))}
     for path, found in bad.items():
         print(f"{path.relative_to(ROOT)}: {'; '.join(found)}")
     return not bad
 
 
-def git(*arguments, capture=False):
-    result = subprocess.run(["git", "-C", str(ROOT), *arguments], check=True, text=True, capture_output=capture)
-    return result.stdout if capture else ""
-
-
-def changed_notes():
-    status = git("status", "--porcelain", "--untracked-files=all", capture=True)
-    paths = [line[3:].strip().strip('"') for line in status.splitlines()]
-    return [path for path in paths if path.startswith("library/") and path.endswith(".md")
-            and Path(path).name not in GENERATED]
-
-
-def publish(message):
-    clean_all()
-    if not report_problems():
-        sys.exit("Fix the notes above, then publish again.")
-    build_index()
-    notes = changed_notes()
-    git("add", "-A")
-    if not git("status", "--porcelain", capture=True).strip():
-        print("Nothing to publish: the repo already matches GitHub.")
-        return
-    titles = [Path(path).stem for path in notes]
-    subject = message or (f"docs: add {titles[0]}" if len(titles) == 1 else f"docs: add {len(titles)} notes")
-    body = "\n".join(f"- {path}" for path in notes) or "- index update"
-    git("commit", "-q", "-m", f"{subject}\n\n{body}")
-    git("pull", "-q", "--rebase")
-    git("push", "-q")
-    print(f"Published {len(notes)} note(s): {git('log', '--oneline', '-1', capture=True).strip()}")
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("command", choices=["check", "index", "publish"])
-    parser.add_argument("--message", help="commit subject for publish; default names the new notes")
+    parser.add_argument("--message", help="commit subject for publish; default names the changed notes")
     args = parser.parse_args()
     if args.command == "check":
         sys.exit(0 if report_problems() else 1)
@@ -199,6 +184,7 @@ def main():
         clean_all()
         build_index()
     else:
+        from publish import publish
         publish(args.message)
 
 

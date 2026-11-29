@@ -1,3 +1,18 @@
 __pycache__/
 .DS_Store
 .obsidian/
+
+# Work files from summarizing: never publish these
+transcript*
+clips/
+*.txt
+*.json
+*.pdf
+*.epub
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.webm
+.env

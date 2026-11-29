@@ -7,7 +7,7 @@ description: Use when the user gives a marketing or sales video, YouTube URL, po
 
 Turn one piece of marketing or sales content into a note in this repo's `library/` folder. Then publish it with the `publish-to-library` skill.
 
-Repo root below: `LIB` (the folder that holds `scripts/library.py`; on the owner's Mac it is `/Users/darknyte/code/APPS/marketing-library`).
+Repo root below: `LIB`, the folder that holds `scripts/library.py`.
 
 ## The library is public
 
@@ -18,6 +18,8 @@ Every note goes on a public GitHub repo. So:
 - `scripts/library.py publish` strips any `## Transcript` section and local paths anyway, but write the note clean in the first place.
 
 ## 1. Get the text
+
+Keep work files (downloads, transcripts, PDFs, clips) outside `LIB`. Publish refuses to run while any non-note file has changed in the repo.
 
 | Content | How |
 |---|---|
@@ -53,11 +55,11 @@ File: `LIB/library/<theme>/<Title>.md`. The title is the real question or hook t
 ```markdown
 ---
 title: Why Do People Scroll Past My Ad?
-format: video            # video, podcast, audio, book, article or course
-author: Alex Hormozi     # who made the original; "Unknown" only if truly not named
-source: https://www.youtube.com/watch?v=...   # public URL only; leave the line out if none
-length: 6 min 12 s       # videos and audio; leave out for text
-speakers: Alex Hormozi, a gym owner from Texas   # optional, for talks with guests or callers
+format: video
+author: Alex Hormozi
+source: https://www.youtube.com/watch?v=...
+length: 6 min 12 s
+speakers: Alex Hormozi, a gym owner from Texas
 tags: [ads, hooks, attention]
 ---
 
@@ -81,6 +83,17 @@ For a book or long talk, the summary can follow its main parts.
 **How to apply it:** one or two sentences any business could act on this week.
 ```
 
+Frontmatter fields, one line each (no comments, no multi-line lists):
+
+- `format`: one of video, podcast, audio, book, article, course.
+- `author`: who made the original. "Unknown" only when they are truly never named.
+- `source`: a public URL. Leave the line out if there is none.
+- `length`: videos and audio only.
+- `speakers`: optional, for talks with guests or callers.
+- `tags`: a one-line list, `[a, b, c]`.
+
+Any other field is dropped when the note is published.
+
 Style model: read `LIB/library/scaling-and-ops/I Do $30M a Year. Why Does It Feel Unprofitable.md` before writing your first note.
 
 Writing rules:
@@ -93,7 +106,7 @@ Writing rules:
 
 ## 4. Check and publish
 
-Run `python3 LIB/scripts/library.py check`. It lists any note that still has TODO, a "For Peek" line, a dash, a bad file name, or is missing `format` or `author`. Fix those, then use the `publish-to-library` skill.
+Run `python3 LIB/scripts/library.py check`. It checks each note as it will be published, and lists any that still has TODO, a Peek mention, a dash, a transcript, a local file path, an unconverted `[[link]]`, a bad file name, or is missing `format` or `author`. Fix those, then use the `publish-to-library` skill.
 
 ## Report
 
