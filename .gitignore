@@ -16,3 +16,4 @@ clips/
 *.wav
 *.webm
 .env
+.claude/settings.local.json

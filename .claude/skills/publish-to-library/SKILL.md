@@ -1,6 +1,6 @@
 ---
 name: publish-to-library
-description: Use when new or edited notes in the marketing library repo are ready and the user wants them committed and pushed to GitHub (whoiscarlo/marketing-library), or says "publish", "upload", "push the notes" or "add it to the library".
+description: Use when new or edited notes in the marketing library repo are ready and the user wants them committed and pushed to GitHub (whoiscarlo/marketing-library, or the user's own fork of it), or says "publish", "upload", "push the notes" or "add it to the library".
 ---
 
 # publish-to-library
@@ -27,7 +27,7 @@ Repo root below: `LIB`, the folder that holds `scripts/library.py`.
 ## Rules
 
 - Never commit notes by hand with `git commit`. The indexes go stale and the cleaning is skipped.
-- Changes to `scripts/`, `skills/` or `.gitignore` are code: commit them on a branch and get them reviewed before they reach `main`.
+- Changes to `scripts/`, `.claude/`, `CLAUDE.md` or `.gitignore` are code: commit them on a branch and get them reviewed before they reach `main`.
 - If the pull hits a conflict, stop and show the user the conflicting files. Do not force-push.
 - "Nothing to publish" means GitHub already has every note. Say so plainly.
 
