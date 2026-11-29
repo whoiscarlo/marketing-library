@@ -164,3 +164,27 @@ How many people each user exposes your brand to just by using the product. Produ
 
 - **From the video:** "email has... one of the most massive fan outs."
 - **Example:** each user emails 100 different people a month and every email carries "Sent via Superhuman." 1,000 users put the name in front of about 100,000 people a month.
+
+### Product market fit
+When a product clearly satisfies a market that wants it. A common leading test is the "40% survey": ask users "How would you feel if you could no longer use this product?" with the answers very disappointed, somewhat disappointed, or not disappointed. If 40% or more say very disappointed, you have early product market fit.
+
+- **From the video:** "if 40% or more of your users say they would be very disappointed without your product, then you have early product market fit."
+- **Example:** 200 users answer and 64 say very disappointed. That is 32%, below the 40% line. Drop the answers from people the product is not built for, and the score among the people it is built for may already be higher.
+
+### NPS: Net Promoter Score
+A score from asking "How likely are you to recommend us?" on a 0 to 10 scale. The share of 9s and 10s (promoters) minus the share of 0 to 6s (detractors).
+
+- **From the video:** loop closing is "an easy way... to add like 10 or 20 points to your NPS score."
+- **Example:** 100 answers: 50 promoters, 20 detractors, 30 in between. NPS = 50 minus 20 = 30.
+
+### Closing the loop
+Going back to every customer who asked for something, once it is built, and telling them personally that it is done.
+
+- **From the video:** "Hey, Bob from five years ago. Remember when you asked for that thing?... We did it."
+- **Example:** 40 people asked for dark mode over three years. The day it ships, someone emails all 40, one at a time, in their original threads.
+
+### Van Westendorp price test
+A quick way to find a price by asking target customers four questions: at what price is it so expensive you would not buy, so cheap you would doubt the quality, starting to get expensive but you would still buy, and a bargain. Use the median answer to the question that fits how you want to be seen.
+
+- **From the video:** "if you have a premium position, the question that supports that is the third question."
+- **Example:** 100 early users answer. The median "getting expensive, but I would still buy" price is $29 a month and the median "bargain" price is $15. A premium product picks about $29 (Superhuman rounded to $30); a value product picks about $15.

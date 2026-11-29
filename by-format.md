@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (102)
+## Videos (104)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [My Clinic Needs More Patients. How Should I Advertise?](library/ads-and-lead-gen/My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
@@ -71,6 +71,8 @@ Every note, grouped by what kind of content it came from.
 - [How Block Blast Rigs the Game to Sell Ads](library/product-growth/How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
 - [How Candy Crush Decides How Close You Get to Winning](library/product-growth/How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
 - [How Dicero Sends Five Purchase Signals for One Sale](library/product-growth/How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)
+- [How Do I Turn Customer Feedback Into Fans Instead of a Backlog?](library/product-growth/How%20Do%20I%20Turn%20Customer%20Feedback%20Into%20Fans%20Instead%20of%20a%20Backlog.md) (SXSW, 1 h 5 min) · [source](https://www.youtube.com/watch?v=JnuRtLqyJHc)
+- [How Do You Turn Individual Users Into Company Accounts?](library/product-growth/How%20Do%20You%20Turn%20Individual%20Users%20Into%20Company%20Accounts.md) (20VC, 26 min 45 s) · [source](https://www.youtube.com/watch?v=X2UbHzX76mw)
 - [How Duolingo Predicts Whether You'll Come Back Tomorrow](library/product-growth/How%20Duolingo%20Predicts%20Whether%20You%27ll%20Come%20Back%20Tomorrow.md) (App teardown creator (unnamed), 0 min 52 s)
 - [How Subway Surfers Changes the Game for Every Player](library/product-growth/How%20Subway%20Surfers%20Changes%20the%20Game%20for%20Every%20Player.md) (App teardown creator (unnamed), 0 min 56 s)
 - [How TikTok Uses 25 On-Device Models to Keep You Scrolling](library/product-growth/How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
@@ -109,11 +111,12 @@ Every note, grouped by what kind of content it came from.
 - [We Do $3.5M a Year. How Do I Break the Glass Ceiling?](library/scaling-and-ops/We%20Do%20%243.5M%20a%20Year.%20How%20Do%20I%20Break%20the%20Glass%20Ceiling.md) (Alex Hormozi, 10 min 7 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=1341s)
 - [We'll Do $80M This Year but Margins Fell to 2%. Should We Keep Scaling?](library/scaling-and-ops/We%27ll%20Do%20%2480M%20This%20Year%20but%20Margins%20Fell%20to%202%25.%20Should%20We%20Keep%20Scaling.md) (Alex Hormozi, 3 min 37 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=840s)
 
-## Podcasts (4)
+## Podcasts (5)
 
 - [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
 - [How Do You Get College Students to Pay $129 a Year for an App?](library/offers-and-pricing/How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
 - [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
+- [How Does a Founder Hand Off Onboarding Without Losing Quality?](library/scaling-and-ops/How%20Does%20a%20Founder%20Hand%20Off%20Onboarding%20Without%20Losing%20Quality.md) (NFX, 22 min 50 s) · [source](https://www.youtube.com/watch?v=ZZVq3Pdz23c)
 - [What Are Acquirers Really Buying When They Buy a Startup?](library/scaling-and-ops/What%20Are%20Acquirers%20Really%20Buying%20When%20They%20Buy%20a%20Startup.md) (Founders in Arms (Immad Akhund and Raj Suri), 49 min 8 s) · [source](https://www.youtube.com/watch?v=JRqlJ8MeApc)
 
 ## Books (22)

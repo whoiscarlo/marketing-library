@@ -147,6 +147,10 @@ Every note, grouped by who made the original.
 - [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
 - [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
 
+## 20VC (1)
+
+- [How Do You Turn Individual Users Into Company Accounts?](library/product-growth/How%20Do%20You%20Turn%20Individual%20Users%20Into%20Company%20Accounts.md) (20VC, 26 min 45 s) · [source](https://www.youtube.com/watch?v=X2UbHzX76mw)
+
 ## AppSumo (1)
 
 - [Give 70% Good Information Before You Sell](library/content-and-social/Give%2070%25%20Good%20Information%20Before%20You%20Sell.md) (AppSumo, 2 min 33 s) · [source](https://www.youtube.com/watch?v=T-OZI1l_8AA&t=0s)
@@ -195,6 +199,10 @@ Every note, grouped by who made the original.
 
 - [The Psychology of Money](library/mindset/The%20Psychology%20of%20Money%20-%20Morgan%20Housel.md) (Morgan Housel)
 
+## NFX (1)
+
+- [How Does a Founder Hand Off Onboarding Without Losing Quality?](library/scaling-and-ops/How%20Does%20a%20Founder%20Hand%20Off%20Onboarding%20Without%20Losing%20Quality.md) (NFX, 22 min 50 s) · [source](https://www.youtube.com/watch?v=ZZVq3Pdz23c)
+
 ## New Economies (1)
 
 - [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
@@ -214,6 +222,10 @@ Every note, grouped by who made the original.
 ## Rory Sutherland (compiled by a fan) (1)
 
 - [Thinking Like Rory Sutherland](library/brand-and-positioning/Thinking%20Like%20Rory%20Sutherland%20-%20Unknown%20compiler.md) (Rory Sutherland (compiled by a fan))
+
+## SXSW (1)
+
+- [How Do I Turn Customer Feedback Into Fans Instead of a Backlog?](library/product-growth/How%20Do%20I%20Turn%20Customer%20Feedback%20Into%20Fans%20Instead%20of%20a%20Backlog.md) (SXSW, 1 h 5 min) · [source](https://www.youtube.com/watch?v=JnuRtLqyJHc)
 
 ## Sabri Suby (1)
 
