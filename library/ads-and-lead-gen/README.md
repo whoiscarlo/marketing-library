@@ -1,0 +1,19 @@
+# Ads and Lead Generation
+
+Paid ads, funnels, cold outreach, referrals, affiliates and getting leads.
+
+[Back to the library](../../README.md)
+
+- [$100M Leads](%24100M%20Leads%20-%20Alex%20Hormozi.md) (Alex Hormozi)
+- [Are Alex Hormozi's Skool Games Ads FTC Compliant?](Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
+- [Confessions of an Advertising Man](Confessions%20of%20an%20Advertising%20Man%20-%20David%20Ogilvy.md) (David Ogilvy)
+- [DotCom Secrets](DotCom%20Secrets%20-%20Russell%20Brunson.md) (Russell Brunson)
+- [Lead Funnels Swipe File](Lead%20Funnels%20-%20Russell%20Brunson.md) (Russell Brunson)
+- [My Clinic Needs More Patients. How Should I Advertise?](My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
+- [My Paid Leads Are Low Quality. What Do I Do?](My%20Paid%20Leads%20Are%20Low%20Quality.%20What%20Do%20I%20Do.md) (Alex Hormozi, 6 min 10 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=370s)
+- [Ogilvy on Advertising](Ogilvy%20on%20Advertising%20-%20David%20Ogilvy.md) (David Ogilvy)
+- [Traffic Secrets](Traffic%20Secrets%20-%20Russell%20Brunson.md) (Russell Brunson)
+- [We're Running Out of Referrals. Where Do Our Next Clients Come From?](We%27re%20Running%20Out%20of%20Referrals.%20Where%20Do%20Our%20Next%20Clients%20Come%20From.md) (Alex Hormozi, 5 min 39 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=1546s)
+- [When Should You Use Cold Outreach Instead of Content?](When%20Should%20You%20Use%20Cold%20Outreach%20Instead%20of%20Content.md) (Alex Hormozi, 5 min 7 s) · [source](https://www.youtube.com/watch?v=rmxxeF-c-pY&t=0s)
+- [Why Do People Scroll Past My Ad?](Why%20Do%20People%20Scroll%20Past%20My%20Ad.md) (Alex Hormozi, 7 min 1 s) · [source](https://www.youtube.com/watch?v=2BJ-Ih7mWiA&t=0s)
+- [Why Your Ads Stop Scaling at $5K a Day](Why%20Your%20Ads%20Stop%20Scaling%20at%20%245K%20a%20Day.md) (Alex Hormozi, 2 min 20 s) · [source](https://www.youtube.com/watch?v=QTDaDVIvoi8&t=0s)

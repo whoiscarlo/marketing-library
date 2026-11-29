@@ -1,0 +1,144 @@
+---
+tags: [business-terms, glossary]
+---
+
+# Glossary
+
+Marketing and business terms in plain words, with worked numbers. The examples come from the "I Do $30M a Year. Why Does It Feel Unprofitable?" note in Scaling and Operations.
+
+## Unit economics (the core math)
+
+### CAC: Customer Acquisition Cost
+What you spend, on average, to get one paying customer. Ad spend divided by new customers.
+
+- **From the video:** "acquisition cost is like 1,500 on the client."
+- **Example:** spend $150,000 on Meta ads, get 100 buyers. CAC = $1,500.
+
+### LTV: Lifetime Value
+The total money one customer pays you over the whole relationship (first purchase plus every upsell and renewal).
+
+- **From the video:** "LTV is like 2,400."
+- **Example:** $2,000 front-end offer + 7% chance of buying the $10K back end ($700) = about $2,700 before refunds and missed payments. Laurianne lands around $2,400.
+
+### LTV to CAC ratio
+How many dollars a customer brings in for every dollar spent getting them. 3 to 1 is the usual healthy target.
+
+- **From the video:** "what is stopping me is our CAC to LTV ratio."
+- **Example:** $2,400 LTV / $1,500 CAC = 1.6 to 1. Too thin. Raise the upgrade rate to 25% and LTV jumps to about $4,200, which is 2.8 to 1.
+
+### AOV: Average Order Value
+The average amount collected on one purchase. Payment plans drag it down because only the first payment counts at checkout.
+
+- **From the video:** "$2,000 or 12-month payment plan for $200 a month, which is why our AOV is like $900."
+- **Example:** half pay $2,000 upfront, half pay $200 for month one. Average collected upfront is closer to $1,100 than $2,000.
+
+### ROAS: Return On Ad Spend
+Revenue earned for every dollar spent on ads.
+
+- **From the video:** "if you spend less, your ROAS will typically increase."
+- **Example:** spend $10,000, earn $30,000. ROAS = 3x. Cut spend, and you keep only the cheapest, best-performing buyers, so ROAS usually rises.
+
+## Offer and funnel terms
+
+### Front end
+The first thing a new customer buys. It is usually cheaper and exists to get people in the door.
+
+- **From the video:** the free webinar and the $2,000 offer.
+
+### Back end
+The higher-priced offer sold to people who already bought the front end.
+
+- **From the video:** "we have a back end. That's 10K, has a 7% upgrade rate."
+
+### Ascension / Ascension rate
+Moving a customer up from a cheaper offer to a more expensive one. The rate is the percent who upgrade.
+
+- **From the video:** "you just have to increase the ascension rate, and that's it."
+- **Example:** 1,000 front-end buyers, 70 buy the $10K program = 7%. Hormozi wants 250 to 500 (25% to 50%).
+
+### Upsell
+Offering a buyer a bigger or extra product after (or during) their purchase. Same idea as ascension.
+
+- **From the video:** "the biggest issue is that you're upselling 7%."
+
+### Self-liquidating offer (SLO)
+A cheap product sold before the main offer, priced so its sales pay back the ad cost. Customers come in at little or no net cost.
+
+- **From the video:** "Are you charging something, like a self-liquidating offer, on the front end?"
+- **Example:** sell a $27 workbook from the ad. If it costs $30 in ads to get each buyer, the workbook almost pays for the ad, and every webinar sale after that is nearly pure profit.
+
+### Webinar funnel
+Ads send people to a free online presentation, which ends with a pitch for a paid offer.
+
+- **From the video:** "free webinar on the front end. You have a $2,000 offer."
+
+### Split test (A/B test)
+Running two or more versions of something at the same time to see which performs better.
+
+- **From the video:** "split testing the first five minutes. Test two or three different intros and look at LTV."
+- **Example:** Intro A gets more people to stay, but Intro B produces more $10K buyers. Intro B wins because it has the higher LTV.
+
+### Through line
+A forced, unbroken path from one step to the next, so customers do not drop off between steps.
+
+- **From the video:** "you show me that you have confirmed your booking for your next call. That way you have a 100% through line to the next."
+
+## Sales team terms
+
+### Setter
+A salesperson who qualifies leads and books meetings, but does not close the sale.
+
+- **From the video:** "they set their goal setting call with what would become a setter."
+
+### Closer
+The salesperson who runs the final sales call and asks for the money.
+
+- **From the video:** "that setter sets for a closer. So they actually get three calls."
+
+### Onboarding call
+The first call after someone buys, to get them started and make sure they get value.
+
+- **From the video:** the onboarding call ends only once the buyer books their next call.
+
+### In house vs. outsourced
+In house: your own employees. Outsourced: another company does the work for you.
+
+- **From the video:** "you will probably have to bring the sales team in house if you want to really fix it."
+
+## Money and payment terms
+
+### BNPL: Buy Now, Pay Later
+Third-party financing (Klarna, Affirm, and similar). The customer pays in installments, but you get most of the money upfront.
+
+- **From the video:** "You should definitely have some BNPL options."
+- **Example:** instead of collecting $200 a month for 12 months yourself, Affirm pays you about $1,900 today and collects the monthly payments itself.
+
+### Third-party financing
+Same idea as BNPL: an outside lender covers the purchase so you get paid now.
+
+- **From the video:** "You'll probably need to get third-party financing in place."
+
+### Payment plan
+The customer pays over time, directly to you. Easier to sell, but slower cash and more risk of missed payments.
+
+- **From the video:** "$200 a month" over 12 months.
+
+### Cash flow
+Money coming in versus money going out over time. You can be profitable on paper and still run out of cash.
+
+- **From the video:** "it's actually a cash flow constraint potentially." Hormozi: "it's self-inflicted. You can just spend less."
+
+### Revenue vs. profit
+Revenue is all money coming in. Profit is what is left after costs.
+
+- **From the video:** $30M in revenue that still "feels unprofitable."
+
+### Lead flow
+The steady stream of new potential customers coming into your sales process.
+
+- **From the video:** "keep spending... to keep lead flow coming into the back."
+
+### Constraint / bottleneck
+The one weakest point that limits the whole business. Fixing anything else does little.
+
+- **From the video:** "this is a back end issue." Hormozi's "deconstrain the business" in the closing ad.

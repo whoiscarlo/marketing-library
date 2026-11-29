@@ -1,0 +1,14 @@
+# Product Growth
+
+How apps and games keep users, price, and make money, learned by taking them apart.
+
+[Back to the library](../../README.md)
+
+- [How Block Blast Rigs the Game to Sell Ads](How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
+- [How Candy Crush Decides How Close You Get to Winning](How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
+- [How Dicero Sends Five Purchase Signals for One Sale](How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)
+- [How Do Apps Making $20K to $100K a Month Get Built and Sold?](How%20Do%20Apps%20Making%20%2420K%20to%20%24100K%20a%20Month%20Get%20Built%20and%20Sold.md) (Shipper team (X post with @chddaniel))
+- [How Duolingo Predicts Whether You'll Come Back Tomorrow](How%20Duolingo%20Predicts%20Whether%20You%27ll%20Come%20Back%20Tomorrow.md) (App teardown creator (unnamed), 0 min 52 s)
+- [How Subway Surfers Changes the Game for Every Player](How%20Subway%20Surfers%20Changes%20the%20Game%20for%20Every%20Player.md) (App teardown creator (unnamed), 0 min 56 s)
+- [How TikTok Uses 25 On-Device Models to Keep You Scrolling](How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
+- [How Tinder Scores Your Photos and Sells Your Popularity](How%20Tinder%20Scores%20Your%20Photos%20and%20Sells%20Your%20Popularity.md) (App teardown creator (unnamed), 1 min 18 s)
