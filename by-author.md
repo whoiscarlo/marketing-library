@@ -162,6 +162,10 @@ Every note, grouped by who made the original.
 
 - [Breakthrough Advertising](library/copywriting/Breakthrough%20Advertising%20-%20Eugene%20Schwartz.md) (Eugene Schwartz)
 
+## Founders in Arms (Immad Akhund and Raj Suri) (1)
+
+- [What Are Acquirers Really Buying When They Buy a Startup?](library/scaling-and-ops/What%20Are%20Acquirers%20Really%20Buying%20When%20They%20Buy%20a%20Startup.md) (Founders in Arms (Immad Akhund and Raj Suri), 49 min 8 s) · [source](https://www.youtube.com/watch?v=JRqlJ8MeApc)
+
 ## Great Leads lesson (unnamed host) (1)
 
 - [Why Should My Copy Sell Only One Big Idea?](library/copywriting/Why%20Should%20My%20Copy%20Sell%20Only%20One%20Big%20Idea.md) (Great Leads lesson (unnamed host), 5 min 7 s) · [source](https://www.youtube.com/watch?v=OyGKFhTf0go&t=0s)
@@ -190,6 +194,10 @@ Every note, grouped by who made the original.
 
 - [The Psychology of Money](library/mindset/The%20Psychology%20of%20Money%20-%20Morgan%20Housel.md) (Morgan Housel)
 
+## New Economies (1)
+
+- [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
+
 ## RevenueCat (Sub Club podcast) (1)
 
 - [How Do You Get College Students to Pay $129 a Year for an App?](library/offers-and-pricing/How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
@@ -217,6 +225,10 @@ Every note, grouped by who made the original.
 ## Simon Sinek (1)
 
 - [Start With Why](library/brand-and-positioning/Start%20With%20Why%20-%20Simon%20Sinek.md) (Simon Sinek)
+
+## This Week in Startups (1)
+
+- [How Does Superhuman Charge $30 a Month for Email When Gmail Is Free?](library/offers-and-pricing/How%20Does%20Superhuman%20Charge%20%2430%20a%20Month%20for%20Email%20When%20Gmail%20Is%20Free.md) (This Week in Startups, 1 h 27 min) · [source](https://www.youtube.com/watch?v=IdYGpiRZIgg)
 
 ## Tim Luong (1)
 

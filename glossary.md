@@ -156,3 +156,11 @@ A line in a creator deal that says the full fee is only paid if the video reache
 
 - **From the video:** "let's maybe just put a minimum view clause on it of 800,000."
 - **Example:** a creator says they always get 1,000,000 views. Set the clause at 700,000. If they hit it, you paid a CPM you were happy with. If not, you are covered.
+
+## Growth terms
+
+### Fan out
+How many people each user exposes your brand to just by using the product. Products used to reach other people, like email, have a large fan out.
+
+- **From the video:** "email has... one of the most massive fan outs."
+- **Example:** each user emails 100 different people a month and every email carries "Sent via Superhuman." 1,000 users put the name in front of about 100,000 people a month.

@@ -13,3 +13,4 @@ How apps and games keep users, price, and make money, learned by taking them apa
 - [How Subway Surfers Changes the Game for Every Player](How%20Subway%20Surfers%20Changes%20the%20Game%20for%20Every%20Player.md) (App teardown creator (unnamed), 0 min 56 s)
 - [How TikTok Uses 25 On-Device Models to Keep You Scrolling](How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
 - [How Tinder Scores Your Photos and Sells Your Popularity](How%20Tinder%20Scores%20Your%20Photos%20and%20Sells%20Your%20Popularity.md) (App teardown creator (unnamed), 1 min 18 s)
+- [What Moats Are Left When Anyone Can Build Software?](What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)

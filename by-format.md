@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (99)
+## Videos (101)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [My Clinic Needs More Patients. How Should I Advertise?](library/ads-and-lead-gen/My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
@@ -48,6 +48,7 @@ Every note, grouped by what kind of content it came from.
 - [Your Business Is Not Broken. The Hard Part Is the Job.](library/mindset/Your%20Business%20Is%20Not%20Broken.%20The%20Hard%20Part%20Is%20the%20Job.md) (Alex Hormozi, 7 min 56 s) · [source](https://www.youtube.com/watch?v=p-ztLVC9R4U&t=0s)
 - [Are My Best Upsell Ideas Scammy?](library/offers-and-pricing/Are%20My%20Best%20Upsell%20Ideas%20Scammy.md) (Alex Hormozi, 2 min 24 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=710s)
 - [Government Caps My Prices. How Do I Grow Margin?](library/offers-and-pricing/Government%20Caps%20My%20Prices.%20How%20Do%20I%20Grow%20Margin.md) (Alex Hormozi, 4 min 3 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=3113s)
+- [How Does Superhuman Charge $30 a Month for Email When Gmail Is Free?](library/offers-and-pricing/How%20Does%20Superhuman%20Charge%20%2430%20a%20Month%20for%20Email%20When%20Gmail%20Is%20Free.md) (This Week in Startups, 1 h 27 min) · [source](https://www.youtube.com/watch?v=IdYGpiRZIgg)
 - [I Built the Best Free Offer I've Ever Made. Why Am I Terrified?](library/offers-and-pricing/I%20Built%20the%20Best%20Free%20Offer%20I%27ve%20Ever%20Made.%20Why%20Am%20I%20Terrified.md) (Alex Hormozi, 13 min 11 s) · [source](https://www.youtube.com/watch?v=2J2KFMxEN-A&t=0s)
 - [How Can a Free Month of Storage Cost $127?](library/offers-and-pricing/money-models-course/How%20Can%20a%20Free%20Month%20of%20Storage%20Cost%20%24127.md) (Alex Hormozi, 13 min 55 s)
 - [How Can Free Content Sell an Expensive Offer?](library/offers-and-pricing/money-models-course/How%20Can%20Free%20Content%20Sell%20an%20Expensive%20Offer.md) (Alex Hormozi, 18 min 12 s)
@@ -73,6 +74,7 @@ Every note, grouped by what kind of content it came from.
 - [How Subway Surfers Changes the Game for Every Player](library/product-growth/How%20Subway%20Surfers%20Changes%20the%20Game%20for%20Every%20Player.md) (App teardown creator (unnamed), 0 min 56 s)
 - [How TikTok Uses 25 On-Device Models to Keep You Scrolling](library/product-growth/How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
 - [How Tinder Scores Your Photos and Sells Your Popularity](library/product-growth/How%20Tinder%20Scores%20Your%20Photos%20and%20Sells%20Your%20Popularity.md) (App teardown creator (unnamed), 1 min 18 s)
+- [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
 - [Can You Sell Big Offers Without a Sales Team?](library/sales/Can%20You%20Sell%20Big%20Offers%20Without%20a%20Sales%20Team.md) (Alex Hormozi, 5 min 4 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=248s)
 - [How Do I Break Into Enterprise Sales With a Team of Three?](library/sales/How%20Do%20I%20Break%20Into%20Enterprise%20Sales%20With%20a%20Team%20of%20Three.md) (Alex Hormozi, 5 min 31 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=3689s)
 - [How Do I Find Out What the Other Side Really Wants?](library/sales/How%20Do%20I%20Find%20Out%20What%20the%20Other%20Side%20Really%20Wants.md) (Alex Hormozi, 2 min 48 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=2282s)
@@ -106,11 +108,12 @@ Every note, grouped by what kind of content it came from.
 - [We Do $3.5M a Year. How Do I Break the Glass Ceiling?](library/scaling-and-ops/We%20Do%20%243.5M%20a%20Year.%20How%20Do%20I%20Break%20the%20Glass%20Ceiling.md) (Alex Hormozi, 10 min 7 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=1341s)
 - [We'll Do $80M This Year but Margins Fell to 2%. Should We Keep Scaling?](library/scaling-and-ops/We%27ll%20Do%20%2480M%20This%20Year%20but%20Margins%20Fell%20to%202%25.%20Should%20We%20Keep%20Scaling.md) (Alex Hormozi, 3 min 37 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=840s)
 
-## Podcasts (3)
+## Podcasts (4)
 
 - [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
 - [How Do You Get College Students to Pay $129 a Year for an App?](library/offers-and-pricing/How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
 - [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
+- [What Are Acquirers Really Buying When They Buy a Startup?](library/scaling-and-ops/What%20Are%20Acquirers%20Really%20Buying%20When%20They%20Buy%20a%20Startup.md) (Founders in Arms (Immad Akhund and Raj Suri), 49 min 8 s) · [source](https://www.youtube.com/watch?v=JRqlJ8MeApc)
 
 ## Books (22)
 
