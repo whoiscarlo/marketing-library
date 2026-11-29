@@ -209,6 +209,10 @@ Every note, grouped by who made the original.
 
 - [Start With Why](library/brand-and-positioning/Start%20With%20Why%20-%20Simon%20Sinek.md) (Simon Sinek)
 
+## Superwall (1)
+
+- [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
+
 ## Tim Luong (1)
 
 - [Create One Killer Offer](library/offers-and-pricing/Create%20One%20Killer%20Offer%20-%20Tim%20Luong.md) (Tim Luong)

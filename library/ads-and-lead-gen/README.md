@@ -8,6 +8,7 @@ Paid ads, funnels, cold outreach, referrals, affiliates and getting leads.
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [Confessions of an Advertising Man](Confessions%20of%20an%20Advertising%20Man%20-%20David%20Ogilvy.md) (David Ogilvy)
 - [DotCom Secrets](DotCom%20Secrets%20-%20Russell%20Brunson.md) (Russell Brunson)
+- [How Did Cal AI Scale Influencer Marketing to $60M a Year?](How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
 - [Lead Funnels Swipe File](Lead%20Funnels%20-%20Russell%20Brunson.md) (Russell Brunson)
 - [My Clinic Needs More Patients. How Should I Advertise?](My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
 - [My Paid Leads Are Low Quality. What Do I Do?](My%20Paid%20Leads%20Are%20Low%20Quality.%20What%20Do%20I%20Do.md) (Alex Hormozi, 6 min 10 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=370s)

@@ -142,3 +142,17 @@ The steady stream of new potential customers coming into your sales process.
 The one weakest point that limits the whole business. Fixing anything else does little.
 
 - **From the video:** "this is a back end issue." Hormozi's "deconstrain the business" in the closing ad.
+
+## Influencer marketing terms
+
+### CPM: Cost Per Mille
+What you pay for 1,000 views of an ad or sponsored video. Price paid divided by views, times 1,000.
+
+- **From the video:** Cal AI looked for "$2, $1 CPM deals" with creators.
+- **Example:** pay a creator $2,000 for a video that gets 1,000,000 views. CPM = $2,000 / 1,000,000 x 1,000 = $2.
+
+### Minimum view clause
+A line in a creator deal that says the full fee is only paid if the video reaches a set number of views.
+
+- **From the video:** "let's maybe just put a minimum view clause on it of 800,000."
+- **Example:** a creator says they always get 1,000,000 views. Set the clause at 700,000. If they hit it, you paid a CPM you were happy with. If not, you are covered.
