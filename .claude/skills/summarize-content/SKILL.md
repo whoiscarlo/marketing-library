@@ -23,12 +23,28 @@ Keep work files (downloads, transcripts, PDFs, clips) outside `LIB`. Publish ref
 
 | Content | How |
 |---|---|
-| YouTube video, video file, podcast, audio file | If the `study-video` skill is installed, run its `prepare` and `transcribe` steps only (and `split` for a compilation of separate callers), then read `transcript.txt` or `clips/*.txt`. Otherwise use YouTube captions or a local Whisper run. Do not use its `draft` or `publish` steps: those write to the private business-mind repo. |
+| YouTube video, video file, podcast, audio file | `python3 LIB/scripts/transcribe.py "<URL or file path>"`. It uses YouTube's own captions when there are any, otherwise it transcribes the audio on this computer with Whisper. Then read `transcript.txt` and `info.json` (title, link, channel, length) from the folder it prints. Add `--whisper` when captions are missing words or names. If a tool is missing, it says what to install: see "Set up transcribing" below. |
 | Article or blog post URL | Fetch the page (WebFetch, or the firecrawl skill when the page needs JavaScript). |
 | PDF book | Read it with the Read tool in page ranges (20 pages per call), or the pdf skill. Read the whole book before writing. |
 | Pasted text, X post, newsletter | Use it as given. Ask for the source URL if there is one. |
 
-A compilation of separate callers or clips gets **one note per clip**. One talk with chapters is still one note.
+A compilation of separate callers or clips gets **one note per clip**: use the `[mm:ss]` times in the transcript to find where each caller starts, and add `&t=<seconds>s` to that note's `source` link. One talk with chapters is still one note.
+
+### Set up transcribing (once per computer)
+
+Ask the user before installing anything. Check what is there with `which yt-dlp ffmpeg mlx_whisper whisper`, then install only what is missing:
+
+| Tool | What it is for | Mac | Windows or Linux |
+|---|---|---|---|
+| yt-dlp | downloads captions and audio from YouTube and most podcast sites | `brew install yt-dlp` | `pip install yt-dlp` |
+| ffmpeg | turns any video or audio into the format Whisper reads | `brew install ffmpeg` | `winget install ffmpeg` or `sudo apt install ffmpeg` |
+| Whisper | turns speech into text, on this computer, free | Apple Silicon (M1 or later): `pip install mlx-whisper` | `pip install openai-whisper` |
+
+- No Homebrew on the Mac? It comes from https://brew.sh.
+- The first Whisper run downloads the speech model once (about 1.5 GB).
+- Speed: on an Apple Silicon Mac an hour of audio takes about 2 minutes. On a laptop without a strong graphics card, openai-whisper can take as long as the audio itself; add `--model small` to the `transcribe.py` command if that is too slow, at some cost in accuracy.
+- Captions need only yt-dlp, so a YouTube video with captions works with no Whisper at all.
+- Never pass browser cookies or a proxy to yt-dlp. Without cookies YouTube only sees an IP, so the worst case is a short rate limit.
 
 ## 2. Pick the theme folder
 
