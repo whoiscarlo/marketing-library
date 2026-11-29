@@ -8,6 +8,7 @@ still there. Removing is the convenience; refusing is the safety net.
 """
 import re
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 FRONTMATTER = re.compile(r"^---\n(.*?)\n---\n", re.S)
 KEY_LINE = re.compile(r"^([A-Za-z_][\w-]*):(.*)$")
@@ -25,7 +26,11 @@ EMBED = re.compile(r"!\[\[[^\]]*\]\]")
 WIKILINK = re.compile(r"\[\[([^\]|#]*)(?:#([^\]|]*))?(?:\|([^\]]+))?\]\]")
 GLOSSARY_TARGETS = {"glossary", "keywords"}
 
-LOCAL_PATH = re.compile(r"/Users/|/home/|~/|\b[A-Za-z]:\\|\\\\[\w.-]+\\")
+LOCAL_PATH = re.compile(r"/Users/|/home/|~/|(?<![\w.])/(?:tmp|private|var|Volumes)/|\b[A-Za-z]:[\\/]|\\\\[\w.-]+\\")
+# Lines the way scripts/transcribe.py writes them: "[12:34] words".
+TRANSCRIPT_LINE = re.compile(r"^\[\d+:\d{2}(?::\d{2})?\] ", re.M)
+# Query fields that make a link private (signed podcast or file links).
+SECRET_QUERY = re.compile(r"token|sig|signature|key|auth|expires|policy|credential|session|^x-amz-|^x-goog-", re.I)
 PRIVATE_WORD = re.compile(r"\bpeek(able)?\b", re.I)
 TODO = re.compile(r"\bTODO\b")
 # Characters that break a clone on Windows or macOS.
@@ -114,10 +119,25 @@ def public_field(key, value):
     return key != "source" or unquote(value).startswith("http")
 
 
+def public_url(url):
+    """The link without a login or private query fields (token=, signature=, ...)."""
+    url = unquote(url)
+    if not url:
+        return url
+    parts = urlsplit(url)
+    host = parts.hostname or ""
+    if parts.port:
+        host = f"{host}:{parts.port}"
+    query = [(name, value) for name, value in parse_qsl(parts.query, keep_blank_values=True)
+             if not SECRET_QUERY.search(name)]
+    return urlunsplit((parts.scheme, host, parts.path, urlencode(query), parts.fragment))
+
+
 def clean_note(text, glossary_link):
     """Return the publishable version of a note. Running it twice changes nothing."""
     pairs, body = split_frontmatter(text)
-    public_pairs = [(key, value) for key, value in pairs if public_field(key, value)]
+    public_pairs = [(key, public_url(value) if key == "source" else value)
+                    for key, value in pairs if public_field(key, value)]
     body = replace_wikilinks(drop_transcripts(body), glossary_link)
     return join_frontmatter(public_pairs, body)
 
@@ -136,6 +156,8 @@ def problems(path, text):
         found.append("has an em dash or en dash")
     if any(is_transcript_heading(line) for line in body.splitlines()) or MACHINE_MARKER in text:
         found.append("still has a transcript")
+    if len(TRANSCRIPT_LINE.findall(body)) >= 3:
+        found.append("has [mm:ss] transcript lines: summarize them instead")
     if LOCAL_PATH.search(text):
         found.append("has a local file path")
     if "[[" in text:

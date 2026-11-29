@@ -17,7 +17,7 @@ Repo root below: `LIB`, the folder that holds `scripts/library.py`.
 
 `publish` does this, in order, and stops with a message at the first thing that is wrong:
 
-- **Refuses** if the checkout is not on `main`, or if any file other than a note, `glossary.md` or the index pages has changed. Work files (transcripts, PDFs, videos) must leave the repo; code changes go on a branch for review.
+- **Refuses** if the checkout is not on `main`, or if any file other than a note, `glossary.md` or the index pages has changed. Work files (transcripts, PDFs, videos) must leave the repo; code changes go on a branch for review. It also refuses when a commit waiting to go to GitHub changes anything that is not a note.
 - **Pulls** the latest `main` from GitHub, so the index includes everyone's notes.
 - **Cleans** every note and the glossary: removes transcript sections, frontmatter fields outside the public list, local `source` paths, image embeds and Obsidian `[[links]]` (glossary links become real links).
 - **Checks** the cleaned files and stops if any is not ready.

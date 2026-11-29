@@ -36,6 +36,7 @@ class PublishTest(unittest.TestCase):
         shutil.copy(SCRIPTS.parent / ".gitignore", self.repo / ".gitignore")
         run("git", "add", "-A", cwd=self.repo)
         run("git", "commit", "-q", "-m", "start", cwd=self.repo)
+        run("git", "push", "-q", "-u", "origin", "main", cwd=self.repo)
 
     def tearDown(self):
         shutil.rmtree(self.tmp)
@@ -65,7 +66,17 @@ class PublishTest(unittest.TestCase):
         result = self.publish()
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("draft notes.md", result.stderr)
-        self.assertEqual(self.remote_files(), [])
+        self.assertNotIn("library/sales/Why Ads Stop.md", self.remote_files())
+
+    def test_committed_code_change_is_not_pushed(self):
+        (self.repo / "scripts" / "extra.py").write_text("print('unreviewed')\n")
+        run("git", "add", "-A", cwd=self.repo)
+        run("git", "commit", "-q", "-m", "code", cwd=self.repo)
+        self.add_note()
+        result = self.publish()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("scripts/extra.py", result.stderr)
+        self.assertNotIn("scripts/extra.py", self.remote_files())
 
     def test_refuses_off_main(self):
         run("git", "switch", "-q", "-c", "draft", cwd=self.repo)

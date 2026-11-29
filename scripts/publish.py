@@ -60,6 +60,12 @@ def commits_to_push(remote_exists):
     return int(git("rev-list", "--count", f"{REMOTE}/{BRANCH}..HEAD").strip())
 
 
+def unpushed_strays(remote_exists):
+    """Files that are not notes, in commits GitHub does not have yet."""
+    log = git("log", "--format=", "--name-only", "-z", f"{REMOTE}/{BRANCH}..HEAD" if remote_exists else "HEAD")
+    return sorted({path.strip() for path in log.split("\0") if path.strip() and not is_publishable_path(path.strip())})
+
+
 def staged_notes():
     """(verb, path) for each staged note, ignoring generated index pages."""
     entries = [entry for entry in git("diff", "--cached", "--name-status", "-z").split("\0") if entry]
@@ -111,6 +117,11 @@ def publish(subject=None):
     if git("diff", "--cached", "--name-only").strip():
         git("commit", "-q", "-m", commit_message(subject, changes))
     pending = commits_to_push(remote_exists)
+    strays = unpushed_strays(remote_exists)
+    if strays:
+        sys.exit("Commits waiting to go to GitHub change files that are not notes, so publish "
+                 "will not push them:\n  " + "\n  ".join(strays)
+                 + "\nCode goes through a reviewed branch. Nothing was pushed.")
     if not pending:
         print("Nothing to publish: GitHub already has every note.")
         return

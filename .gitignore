@@ -16,4 +16,5 @@ clips/
 *.wav
 *.webm
 .env
-.claude/settings.local.json
+# Shared Claude Code settings may be published; the personal settings.local.json stays ignored by *.json.
+!.claude/settings.json
