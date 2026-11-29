@@ -7,6 +7,7 @@ How apps and games keep users, price, and make money, learned by taking them apa
 - [How Block Blast Rigs the Game to Sell Ads](How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
 - [How Candy Crush Decides How Close You Get to Winning](How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
 - [How Dicero Sends Five Purchase Signals for One Sale](How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)
+- [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
 - [How Do Apps Making $20K to $100K a Month Get Built and Sold?](How%20Do%20Apps%20Making%20%2420K%20to%20%24100K%20a%20Month%20Get%20Built%20and%20Sold.md) (Shipper team (X post with @chddaniel))
 - [How Duolingo Predicts Whether You'll Come Back Tomorrow](How%20Duolingo%20Predicts%20Whether%20You%27ll%20Come%20Back%20Tomorrow.md) (App teardown creator (unnamed), 0 min 52 s)
 - [How Subway Surfers Changes the Game for Every Player](How%20Subway%20Surfers%20Changes%20the%20Game%20for%20Every%20Player.md) (App teardown creator (unnamed), 0 min 56 s)

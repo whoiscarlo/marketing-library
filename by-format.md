@@ -106,9 +106,10 @@ Every note, grouped by what kind of content it came from.
 - [We Do $3.5M a Year. How Do I Break the Glass Ceiling?](library/scaling-and-ops/We%20Do%20%243.5M%20a%20Year.%20How%20Do%20I%20Break%20the%20Glass%20Ceiling.md) (Alex Hormozi, 10 min 7 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=1341s)
 - [We'll Do $80M This Year but Margins Fell to 2%. Should We Keep Scaling?](library/scaling-and-ops/We%27ll%20Do%20%2480M%20This%20Year%20but%20Margins%20Fell%20to%202%25.%20Should%20We%20Keep%20Scaling.md) (Alex Hormozi, 3 min 37 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=840s)
 
-## Podcasts (1)
+## Podcasts (2)
 
 - [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
+- [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
 
 ## Books (22)
 
