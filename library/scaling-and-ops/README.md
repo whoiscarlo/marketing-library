@@ -6,6 +6,7 @@ Growing revenue and margin, unit economics, hiring, delegation and systems.
 
 - [Everything I Fix Unravels When I Leave. Why?](Everything%20I%20Fix%20Unravels%20When%20I%20Leave.%20Why.md) (Alex Hormozi, 6 min 10 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=0s)
 - [Good to Great Diagnostic Tool](Good%20to%20Great%20Diagnostic%20Tool%20-%20Jim%20Collins.md) (Jim Collins)
+- [How Do I Sell My Company When the First Offers Are Too Low?](How%20Do%20I%20Sell%20My%20Company%20When%20the%20First%20Offers%20Are%20Too%20Low.md) (My First Million, 68 min 8 s) · [source](https://www.youtube.com/watch?v=wgTOoJ_UkmQ)
 - [How Do I Turn My Audience Into a Real Business?](How%20Do%20I%20Turn%20My%20Audience%20Into%20a%20Real%20Business.md) (Unknown, 4 min 22 s) · [source](https://www.youtube.com/watch?v=hpOoEsd4lYM&t=0s)
 - [How Does a Founder Hand Off Onboarding Without Losing Quality?](How%20Does%20a%20Founder%20Hand%20Off%20Onboarding%20Without%20Losing%20Quality.md) (NFX, 22 min 50 s) · [source](https://www.youtube.com/watch?v=ZZVq3Pdz23c)
 - [I Build $30M of Spec Homes a Year. How Do I Get Enough Land and Cash to Grow?](I%20Build%20%2430M%20of%20Spec%20Homes%20a%20Year.%20How%20Do%20I%20Get%20Enough%20Land%20and%20Cash%20to%20Grow.md) (Alex Hormozi, 9 min 31 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=0s)

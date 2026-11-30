@@ -135,6 +135,11 @@ Every note, grouped by who made the original.
 - [Use the A.I.D.A. Formula for selling anything](library/copywriting/Use%20the%20A.I.D.A.%20Formula%20for%20selling%20anything.md) (The Copywriting Course, 1 min 51 s) · [source](https://www.youtube.com/watch?v=MzdiydBLc54&t=0s)
 - [Why Offer Three Prices Instead of One?](library/offers-and-pricing/Why%20Offer%20Three%20Prices%20Instead%20of%20One.md) (The Copywriting Course, 11 min 13 s) · [source](https://www.youtube.com/watch?v=RMSx9dEXMhg&t=0s)
 
+## Brett Malinowski (2)
+
+- [How Did Cal AI Grow Past $2M a Month Once Influencers Topped Out?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Grow%20Past%20%242M%20a%20Month%20Once%20Influencers%20Topped%20Out.md) (Brett Malinowski, 64 min 24 s) · [source](https://www.youtube.com/watch?v=5fQ-JyHggBI)
+- [How Did Cal AI Reach $1M a Month Six Months After Launch?](library/product-growth/How%20Did%20Cal%20AI%20Reach%20%241M%20a%20Month%20Six%20Months%20After%20Launch.md) (Brett Malinowski, 81 min 21 s) · [source](https://www.youtube.com/watch?v=t0U3UREdjmo)
+
 ## Copyblogger (2)
 
 - [How to Write Magnetic Headlines](library/copywriting/How%20to%20Write%20Magnetic%20Headlines%20-%20Copyblogger.md) (Copyblogger)
@@ -150,6 +155,11 @@ Every note, grouped by who made the original.
 - [Crush It](library/content-and-social/Crush%20It%20-%20Gary%20Vaynerchuk.md) (Gary Vaynerchuk)
 - [What Should a Small Business Post on Social Media?](library/content-and-social/What%20Should%20a%20Small%20Business%20Post%20on%20Social%20Media.md) (Gary Vaynerchuk, 9 min 24 s) · [source](https://www.youtube.com/watch?v=ZT4kiDO_g7M&t=0s)
 
+## My First Million (2)
+
+- [How Do I Find an AI App Idea Worth Building?](library/product-growth/How%20Do%20I%20Find%20an%20AI%20App%20Idea%20Worth%20Building.md) (My First Million, 71 min 37 s) · [source](https://www.youtube.com/watch?v=6NZ8-WQGb-g)
+- [How Do I Sell My Company When the First Offers Are Too Low?](library/scaling-and-ops/How%20Do%20I%20Sell%20My%20Company%20When%20the%20First%20Offers%20Are%20Too%20Low.md) (My First Million, 68 min 8 s) · [source](https://www.youtube.com/watch?v=wgTOoJ_UkmQ)
+
 ## This Week in Startups (2)
 
 - [How Does Superhuman Charge $30 a Month for Email When Gmail Is Free?](library/offers-and-pricing/How%20Does%20Superhuman%20Charge%20%2430%20a%20Month%20for%20Email%20When%20Gmail%20Is%20Free.md) (This Week in Startups, 1 h 27 min) · [source](https://www.youtube.com/watch?v=IdYGpiRZIgg)
@@ -158,6 +168,10 @@ Every note, grouped by who made the original.
 ## 20VC (1)
 
 - [How Do You Turn Individual Users Into Company Accounts?](library/product-growth/How%20Do%20You%20Turn%20Individual%20Users%20Into%20Company%20Accounts.md) (20VC, 26 min 45 s) · [source](https://www.youtube.com/watch?v=X2UbHzX76mw)
+
+## App Leaders by Adapty (1)
+
+- [What Are You Actually Paying For With UGC, Influencers and Paid Ads?](library/ads-and-lead-gen/What%20Are%20You%20Actually%20Paying%20For%20With%20UGC%2C%20Influencers%20and%20Paid%20Ads.md) (App Leaders by Adapty, 50 min 41 s) · [source](https://www.youtube.com/watch?v=OxE79rpGioI)
 
 ## App Masters (1)
 
@@ -231,6 +245,10 @@ Every note, grouped by who made the original.
 
 - [How Does a Founder Hand Off Onboarding Without Losing Quality?](library/scaling-and-ops/How%20Does%20a%20Founder%20Hand%20Off%20Onboarding%20Without%20Losing%20Quality.md) (NFX, 22 min 50 s) · [source](https://www.youtube.com/watch?v=ZZVq3Pdz23c)
 
+## Nathan Latka (1)
+
+- [Why Do Extra Onboarding Questions Make More People Pay?](library/product-growth/Why%20Do%20Extra%20Onboarding%20Questions%20Make%20More%20People%20Pay.md) (Nathan Latka, 20 min 18 s) · [source](https://www.youtube.com/watch?v=x_hP76-nXFw)
+
 ## New Economies (1)
 
 - [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
@@ -263,6 +281,10 @@ Every note, grouped by who made the original.
 
 - [Is My Copy Just My Best Sales Pitch, Written Down?](library/copywriting/Is%20My%20Copy%20Just%20My%20Best%20Sales%20Pitch%2C%20Written%20Down.md) (Sabri Suby, 93 min 6 s) · [source](https://www.youtube.com/watch?v=bFR1y5_kAB4&t=0s)
 
+## Sebastian Stef (1)
+
+- [How Does Cal AI Turn a Viral Video Into a Paying User?](library/product-growth/How%20Does%20Cal%20AI%20Turn%20a%20Viral%20Video%20Into%20a%20Paying%20User.md) (Sebastian Stef, 31 min 3 s) · [source](https://www.youtube.com/watch?v=wMk_t8F1rOc)
+
 ## Shipper team (X post with @chddaniel) (1)
 
 - [How Do Apps Making $20K to $100K a Month Get Built and Sold?](library/product-growth/How%20Do%20Apps%20Making%20%2420K%20to%20%24100K%20a%20Month%20Get%20Built%20and%20Sold.md) (Shipper team (X post with @chddaniel))
@@ -271,6 +293,10 @@ Every note, grouped by who made the original.
 
 - [Start With Why](library/brand-and-positioning/Start%20With%20Why%20-%20Simon%20Sinek.md) (Simon Sinek)
 
+## Starter Story (1)
+
+- [Is It Still Worth Building an iOS App in 2026?](library/product-growth/Is%20It%20Still%20Worth%20Building%20an%20iOS%20App%20in%202026.md) (Starter Story, 13 min 35 s) · [source](https://www.youtube.com/watch?v=sAr9FWEQZAk)
+
 ## Starter Story Build (1)
 
 - [How Do I Build a UGC Creator Program for My App From Scratch?](library/ads-and-lead-gen/How%20Do%20I%20Build%20a%20UGC%20Creator%20Program%20for%20My%20App%20From%20Scratch.md) (Starter Story Build, 15 min 24 s) · [source](https://www.youtube.com/watch?v=dqEmcgs1KkU)
@@ -278,6 +304,10 @@ Every note, grouped by who made the original.
 ## Steven Cravotta (1)
 
 - [Why Do Customers Who Love My Product Still Leave?](library/product-growth/Why%20Do%20Customers%20Who%20Love%20My%20Product%20Still%20Leave.md) (Steven Cravotta, 14 min 26 s) · [source](https://www.youtube.com/watch?v=HUOS1P2nRzI)
+
+## Sub Club by RevenueCat (1)
+
+- [Which Creators Will Actually Sell My App?](library/ads-and-lead-gen/Which%20Creators%20Will%20Actually%20Sell%20My%20App.md) (Sub Club by RevenueCat, 1 h 9 min 34 s) · [source](https://www.youtube.com/watch?v=22wFjjVyXUI)
 
 ## Superhuman HQ (1)
 

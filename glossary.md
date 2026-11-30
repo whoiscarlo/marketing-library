@@ -296,3 +296,21 @@ A paywall that cannot be skipped: the user must start a trial or pay before usin
 
 - **From the video:** "it is a hard paywall because you can't access the core functionality of the app unless you pay."
 - **Example:** an AI photo app shows a skippable paywall in onboarding, lets users browse example results, then shows a hard paywall when they tap send on their first edit.
+
+### Incrementality test
+Turning one marketing channel off for a few days (or for one region) and comparing sales with when it is on. The drop shows what that channel really adds, which tracking tools often miss.
+
+- **From the video:** "doing incrementality tests, which is kind of like not running a certain channel, turning it off for a few days, turning it on, seeing what the difference is."
+- **Example:** an app makes $10,000 a day with TikTok ads running. With the ads paused for three days it makes $8,500 a day, so the ads add about $1,500 a day, whatever the dashboard credits them with.
+
+### Custom product page
+An extra version of an app's App Store page, with its own screenshots and its own link. Apple reports downloads and revenue for each one, so sending one ad source to its own page shows what that source earned.
+
+- **From the video:** "for each custom product page, you're able to see the amount of revenue that that page by itself generated."
+- **Example:** all Meta ads link to a custom product page that earns $20,000 in a week. Some viewers search the App Store instead of tapping the ad, so the real figure is higher, perhaps about $26,000 if you add 30%.
+
+### Expected value (EV)
+The chance of an outcome times what it is worth, added up across the possible outcomes. It lets you compare a sure thing with a gamble on one scale.
+
+- **From the video:** "it's like the percent chance of winning something and then the prize and you multiply them together."
+- **Example:** a buyer offers $10M and the deal is 90% likely to close, so the offer is worth about $9M. Keeping the company gives a 20% chance of $40M ($8M), a 50% chance of $2M ($1M) and a 30% chance of nothing, or about $9M in total. The two options are worth the same, so the risk you can live with decides.
