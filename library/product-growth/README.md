@@ -20,6 +20,7 @@ How apps and games keep users, price, and make money, learned by taking them apa
 - [How TikTok Uses 25 On-Device Models to Keep You Scrolling](How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
 - [How Tinder Scores Your Photos and Sells Your Popularity](How%20Tinder%20Scores%20Your%20Photos%20and%20Sells%20Your%20Popularity.md) (App teardown creator (unnamed), 1 min 18 s)
 - [If Viral Features Always Fade, What Actually Makes a Product Spread?](If%20Viral%20Features%20Always%20Fade%2C%20What%20Actually%20Makes%20a%20Product%20Spread.md) (Lenny's Podcast, 1 h 25 min) · [source](https://www.youtube.com/watch?v=0igjSRZyX-w)
+- [Superhuman Key Lessons: What Rahul Vohra Repeats in Every Interview](Superhuman%20Key%20Lessons.md) (Rahul Vohra)
 - [What Moats Are Left When Anyone Can Build Software?](What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
 - [What Should a Bootstrapped App Focus On to Reach $100K a Month?](What%20Should%20a%20Bootstrapped%20App%20Focus%20On%20to%20Reach%20%24100K%20a%20Month.md) (FunnelFox, 51 min 31 s) · [source](https://www.youtube.com/watch?v=zjS_C3xreGs)
 - [Why Do Customers Who Love My Product Still Leave?](Why%20Do%20Customers%20Who%20Love%20My%20Product%20Still%20Leave.md) (Steven Cravotta, 14 min 26 s) · [source](https://www.youtube.com/watch?v=HUOS1P2nRzI)

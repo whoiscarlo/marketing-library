@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (114)
+## Videos (115)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [How Do I Build a UGC Creator Program for My App From Scratch?](library/ads-and-lead-gen/How%20Do%20I%20Build%20a%20UGC%20Creator%20Program%20for%20My%20App%20From%20Scratch.md) (Starter Story Build, 15 min 24 s) · [source](https://www.youtube.com/watch?v=dqEmcgs1KkU)
@@ -83,6 +83,7 @@ Every note, grouped by what kind of content it came from.
 - [How Subway Surfers Changes the Game for Every Player](library/product-growth/How%20Subway%20Surfers%20Changes%20the%20Game%20for%20Every%20Player.md) (App teardown creator (unnamed), 0 min 56 s)
 - [How TikTok Uses 25 On-Device Models to Keep You Scrolling](library/product-growth/How%20TikTok%20Uses%2025%20On-Device%20Models%20to%20Keep%20You%20Scrolling.md) (App teardown creator (unnamed), 1 min 28 s)
 - [How Tinder Scores Your Photos and Sells Your Popularity](library/product-growth/How%20Tinder%20Scores%20Your%20Photos%20and%20Sells%20Your%20Popularity.md) (App teardown creator (unnamed), 1 min 18 s)
+- [Superhuman Key Lessons: What Rahul Vohra Repeats in Every Interview](library/product-growth/Superhuman%20Key%20Lessons.md) (Rahul Vohra)
 - [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
 - [What Should a Bootstrapped App Focus On to Reach $100K a Month?](library/product-growth/What%20Should%20a%20Bootstrapped%20App%20Focus%20On%20to%20Reach%20%24100K%20a%20Month.md) (FunnelFox, 51 min 31 s) · [source](https://www.youtube.com/watch?v=zjS_C3xreGs)
 - [Why Do Customers Who Love My Product Still Leave?](library/product-growth/Why%20Do%20Customers%20Who%20Love%20My%20Product%20Still%20Leave.md) (Steven Cravotta, 14 min 26 s) · [source](https://www.youtube.com/watch?v=HUOS1P2nRzI)

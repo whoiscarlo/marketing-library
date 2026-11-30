@@ -235,6 +235,10 @@ Every note, grouped by who made the original.
 
 - [What Moats Are Left When Anyone Can Build Software?](library/product-growth/What%20Moats%20Are%20Left%20When%20Anyone%20Can%20Build%20Software.md) (New Economies, 1 h 1 min) · [source](https://www.youtube.com/watch?v=W8dy67rGzo8)
 
+## Rahul Vohra (1)
+
+- [Superhuman Key Lessons: What Rahul Vohra Repeats in Every Interview](library/product-growth/Superhuman%20Key%20Lessons.md) (Rahul Vohra)
+
 ## RevenueCat (Sub Club podcast) (1)
 
 - [How Do You Get College Students to Pay $129 a Year for an App?](library/offers-and-pricing/How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
