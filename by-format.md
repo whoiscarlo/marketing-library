@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (120)
+## Videos (121)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [How Did Cal AI Grow Past $2M a Month Once Influencers Topped Out?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Grow%20Past%20%242M%20a%20Month%20Once%20Influencers%20Topped%20Out.md) (Brett Malinowski, 64 min 24 s) · [source](https://www.youtube.com/watch?v=5fQ-JyHggBI)
@@ -73,6 +73,7 @@ Every note, grouped by what kind of content it came from.
 - [What's the Best Offer to Get Wedding Photographer Clients?](library/offers-and-pricing/What%27s%20the%20Best%20Offer%20to%20Get%20Wedding%20Photographer%20Clients.md) (Alex Hormozi, 1 min 0 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=2450s)
 - [Why Offer Three Prices Instead of One?](library/offers-and-pricing/Why%20Offer%20Three%20Prices%20Instead%20of%20One.md) (The Copywriting Course, 11 min 13 s) · [source](https://www.youtube.com/watch?v=RMSx9dEXMhg&t=0s)
 - [App Reverse Engineering Keywords](library/product-growth/App%20Reverse%20Engineering%20Keywords.md) (App teardown creator (unnamed))
+- [Cal AI Key Lessons: What the Founders Repeat, and Where They Contradict Each Other](library/product-growth/Cal%20AI%20Key%20Lessons.md) (Zach Yadegari, Blake Anderson, Henry Langmack, Jake Castillo)
 - [How Block Blast Rigs the Game to Sell Ads](library/product-growth/How%20Block%20Blast%20Rigs%20the%20Game%20to%20Sell%20Ads.md) (App teardown creator (unnamed), 1 min 5 s)
 - [How Candy Crush Decides How Close You Get to Winning](library/product-growth/How%20Candy%20Crush%20Decides%20How%20Close%20You%20Get%20to%20Winning.md) (App teardown creator (unnamed), 1 min 14 s)
 - [How Dicero Sends Five Purchase Signals for One Sale](library/product-growth/How%20Dicero%20Sends%20Five%20Purchase%20Signals%20for%20One%20Sale.md) (App teardown creator (unnamed), 0 min 48 s)

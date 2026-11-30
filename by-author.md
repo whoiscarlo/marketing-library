@@ -325,6 +325,10 @@ Every note, grouped by who made the original.
 
 - [On Writing Well](library/copywriting/On%20Writing%20Well%20-%20William%20Zinsser.md) (William Zinsser)
 
+## Zach Yadegari, Blake Anderson, Henry Langmack, Jake Castillo (1)
+
+- [Cal AI Key Lessons: What the Founders Repeat, and Where They Contradict Each Other](library/product-growth/Cal%20AI%20Key%20Lessons.md) (Zach Yadegari, Blake Anderson, Henry Langmack, Jake Castillo)
+
 ## a16z (1)
 
 - [Why Do Points and Badges Not Make Software Fun?](library/product-growth/Why%20Do%20Points%20and%20Badges%20Not%20Make%20Software%20Fun.md) (a16z, 16 min 3 s) · [source](https://www.youtube.com/watch?v=zaxAdRlyZQ8)
