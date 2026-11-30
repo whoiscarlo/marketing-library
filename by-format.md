@@ -4,7 +4,7 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (121)
+## Videos (122)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
 - [How Did Cal AI Grow Past $2M a Month Once Influencers Topped Out?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Grow%20Past%20%242M%20a%20Month%20Once%20Influencers%20Topped%20Out.md) (Brett Malinowski, 64 min 24 s) · [source](https://www.youtube.com/watch?v=5fQ-JyHggBI)
@@ -30,6 +30,7 @@ Every note, grouped by what kind of content it came from.
 - [Give 70% Good Information Before You Sell](library/content-and-social/Give%2070%25%20Good%20Information%20Before%20You%20Sell.md) (AppSumo, 2 min 33 s) · [source](https://www.youtube.com/watch?v=T-OZI1l_8AA&t=0s)
 - [I Send 100,000 Emails a Month. What Should I Give Away?](library/content-and-social/I%20Send%20100%2C000%20Emails%20a%20Month.%20What%20Should%20I%20Give%20Away.md) (Alex Hormozi, 5 min 58 s) · [source](https://www.youtube.com/watch?v=jdGLv07IS08&t=0s)
 - [My Newsletter Loses 11% of Subscribers a Month. How Do I Fix Onboarding?](library/content-and-social/My%20Newsletter%20Loses%2011%25%20of%20Subscribers%20a%20Month.%20How%20Do%20I%20Fix%20Onboarding.md) (Alex Hormozi, 4 min 5 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=740s)
+- [UGC Key Lessons: What Small App Teams Say About Paying Creators for Short Videos](library/content-and-social/UGC%20Key%20Lessons.md) (Dillion Verma, Jay (Nomad Table), Canyon (Sideshift), Brett Bauman and Zack Hargett (Coconote), Steven Cravotta)
 - [What Should a Small Business Post on Social Media?](library/content-and-social/What%20Should%20a%20Small%20Business%20Post%20on%20Social%20Media.md) (Gary Vaynerchuk, 9 min 24 s) · [source](https://www.youtube.com/watch?v=ZT4kiDO_g7M&t=0s)
 - [Why More Content Can Make Customers Leave](library/content-and-social/Why%20More%20Content%20Can%20Make%20Customers%20Leave.md) (Alex Hormozi, 3 min 25 s) · [source](https://www.youtube.com/watch?v=eDGi58TGLwE&t=0s)
 - [Why Run 20 TikTok Accounts Instead of One?](library/content-and-social/Why%20Run%2020%20TikTok%20Accounts%20Instead%20of%20One.md) (Ecomm Cowboy, 19 min 38 s) · [source](https://www.youtube.com/watch?v=lUo_ae6audc)

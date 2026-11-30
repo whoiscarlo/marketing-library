@@ -189,6 +189,10 @@ Every note, grouped by who made the original.
 
 - [The Mundanity of Excellence](library/mindset/The%20Mundanity%20of%20Excellence%20-%20Daniel%20Chambliss.md) (Daniel F. Chambliss)
 
+## Dillion Verma, Jay (Nomad Table), Canyon (Sideshift), Brett Bauman and Zack Hargett (Coconote), Steven Cravotta (1)
+
+- [UGC Key Lessons: What Small App Teams Say About Paying Creators for Short Videos](library/content-and-social/UGC%20Key%20Lessons.md) (Dillion Verma, Jay (Nomad Table), Canyon (Sideshift), Brett Bauman and Zack Hargett (Coconote), Steven Cravotta)
+
 ## Ecomm Cowboy (1)
 
 - [Why Run 20 TikTok Accounts Instead of One?](library/content-and-social/Why%20Run%2020%20TikTok%20Accounts%20Instead%20of%20One.md) (Ecomm Cowboy, 19 min 38 s) · [source](https://www.youtube.com/watch?v=lUo_ae6audc)
