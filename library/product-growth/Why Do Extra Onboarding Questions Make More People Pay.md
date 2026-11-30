@@ -20,7 +20,7 @@ Zach Yadegari co-founded Cal AI, an app that counts calories from a photo of you
 |---|---|
 | Launch | May 2024 |
 | First $1M in sales | September 2024, about 5 months in |
-| Revenue collected in 2025 so far | a little over $10M |
+| Revenue collected in 2025 so far | a little over $10M (he first said about $9M, then corrected himself after checking) |
 | Run rate for the next 12 months | over $35M |
 | New downloads a day | 20,000 to 30,000 |
 | First session users who start a trial or pay | 20 to 25% |
