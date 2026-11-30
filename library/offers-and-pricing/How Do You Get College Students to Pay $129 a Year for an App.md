@@ -53,6 +53,8 @@ On the sale: Quizlet first reached out when the app was a few months old. Once t
 
 Other points: transcribing the audio cost them more than the AI summaries. They did not worry about these costs early, since AI keeps getting cheaper.
 
+Also see: a 73 second clip from Startup Clips Daily, [How Coconote Got Hundreds of Millions of Views With Zero Followers](https://www.youtube.com/shorts/jeQke2psnPA). It adds one framing: they chose to launch fast rather than perfect flows, because, quoting Sam Altman, momentum is like oxygen for a startup, and early momentum let them put more energy and cash back into growth.
+
 ## Takeaways
 
 - **A premium price can build trust.** For a tool people rely on, cheap can read as risky.

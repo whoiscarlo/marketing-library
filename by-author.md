@@ -114,6 +114,14 @@ Every note, grouped by who made the original.
 - [Should I Add Qualifiers If My Close Rate Is Low?](library/sales/Should%20I%20Add%20Qualifiers%20If%20My%20Close%20Rate%20Is%20Low.md) (Unknown, 7 min 1 s)
 - [How Do I Turn My Audience Into a Real Business?](library/scaling-and-ops/How%20Do%20I%20Turn%20My%20Audience%20Into%20a%20Real%20Business.md) (Unknown, 4 min 22 s) · [source](https://www.youtube.com/watch?v=hpOoEsd4lYM&t=0s)
 
+## Superwall (5)
+
+- [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
+- [How Did One Video Format Take an AI Photo App to $300K a Month in 45 Days?](library/content-and-social/How%20Did%20One%20Video%20Format%20Take%20an%20AI%20Photo%20App%20to%20%24300K%20a%20Month%20in%2045%20Days.md) (Superwall, 57 min 23 s) · [source](https://www.youtube.com/watch?v=PFfo4JySptw)
+- [How Does a Solo Founder Run 60 UGC Creators for 44 Million Views a Month?](library/content-and-social/How%20Does%20a%20Solo%20Founder%20Run%2060%20UGC%20Creators%20for%2044%20Million%20Views%20a%20Month.md) (Superwall, 55 min 8 s) · [source](https://www.youtube.com/watch?v=RVnnqTrSKZY)
+- [Who Do You Hire to Scale a UGC Program, and Which Niches Still Work?](library/content-and-social/Who%20Do%20You%20Hire%20to%20Scale%20a%20UGC%20Program%2C%20and%20Which%20Niches%20Still%20Work.md) (Superwall, 53 min 54 s) · [source](https://www.youtube.com/watch?v=SuUJgmbQrVc)
+- [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
+
 ## Russell Brunson (4)
 
 - [DotCom Secrets](library/ads-and-lead-gen/DotCom%20Secrets%20-%20Russell%20Brunson.md) (Russell Brunson)
@@ -142,14 +150,18 @@ Every note, grouped by who made the original.
 - [Crush It](library/content-and-social/Crush%20It%20-%20Gary%20Vaynerchuk.md) (Gary Vaynerchuk)
 - [What Should a Small Business Post on Social Media?](library/content-and-social/What%20Should%20a%20Small%20Business%20Post%20on%20Social%20Media.md) (Gary Vaynerchuk, 9 min 24 s) · [source](https://www.youtube.com/watch?v=ZT4kiDO_g7M&t=0s)
 
-## Superwall (2)
+## This Week in Startups (2)
 
-- [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
-- [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
+- [How Does Superhuman Charge $30 a Month for Email When Gmail Is Free?](library/offers-and-pricing/How%20Does%20Superhuman%20Charge%20%2430%20a%20Month%20for%20Email%20When%20Gmail%20Is%20Free.md) (This Week in Startups, 1 h 27 min) · [source](https://www.youtube.com/watch?v=IdYGpiRZIgg)
+- [How Do You Turn a Product Market Fit Survey Into a Roadmap?](library/product-growth/How%20Do%20You%20Turn%20a%20Product%20Market%20Fit%20Survey%20Into%20a%20Roadmap.md) (This Week in Startups, 1 h 16 min 52 s) · [source](https://www.youtube.com/watch?v=19WpIbBhxJU)
 
 ## 20VC (1)
 
 - [How Do You Turn Individual Users Into Company Accounts?](library/product-growth/How%20Do%20You%20Turn%20Individual%20Users%20Into%20Company%20Accounts.md) (20VC, 26 min 45 s) · [source](https://www.youtube.com/watch?v=X2UbHzX76mw)
+
+## App Masters (1)
+
+- [Why Did My Influencer Video Get 50,000 Views Instead of a Million?](library/ads-and-lead-gen/Why%20Did%20My%20Influencer%20Video%20Get%2050%2C000%20Views%20Instead%20of%20a%20Million.md) (App Masters, 6 min 57 s) · [source](https://www.youtube.com/watch?v=DaqmMbCKkeA)
 
 ## AppSumo (1)
 
@@ -163,6 +175,10 @@ Every note, grouped by who made the original.
 
 - [The Mundanity of Excellence](library/mindset/The%20Mundanity%20of%20Excellence%20-%20Daniel%20Chambliss.md) (Daniel F. Chambliss)
 
+## Ecomm Cowboy (1)
+
+- [Why Run 20 TikTok Accounts Instead of One?](library/content-and-social/Why%20Run%2020%20TikTok%20Accounts%20Instead%20of%20One.md) (Ecomm Cowboy, 19 min 38 s) · [source](https://www.youtube.com/watch?v=lUo_ae6audc)
+
 ## Eugene Schwartz (1)
 
 - [Breakthrough Advertising](library/copywriting/Breakthrough%20Advertising%20-%20Eugene%20Schwartz.md) (Eugene Schwartz)
@@ -170,6 +186,10 @@ Every note, grouped by who made the original.
 ## Founders in Arms (Immad Akhund and Raj Suri) (1)
 
 - [What Are Acquirers Really Buying When They Buy a Startup?](library/scaling-and-ops/What%20Are%20Acquirers%20Really%20Buying%20When%20They%20Buy%20a%20Startup.md) (Founders in Arms (Immad Akhund and Raj Suri), 49 min 8 s) · [source](https://www.youtube.com/watch?v=JRqlJ8MeApc)
+
+## FunnelFox (1)
+
+- [What Should a Bootstrapped App Focus On to Reach $100K a Month?](library/product-growth/What%20Should%20a%20Bootstrapped%20App%20Focus%20On%20to%20Reach%20%24100K%20a%20Month.md) (FunnelFox, 51 min 31 s) · [source](https://www.youtube.com/watch?v=zjS_C3xreGs)
 
 ## Great Leads lesson (unnamed host) (1)
 
@@ -247,9 +267,21 @@ Every note, grouped by who made the original.
 
 - [Start With Why](library/brand-and-positioning/Start%20With%20Why%20-%20Simon%20Sinek.md) (Simon Sinek)
 
-## This Week in Startups (1)
+## Starter Story Build (1)
 
-- [How Does Superhuman Charge $30 a Month for Email When Gmail Is Free?](library/offers-and-pricing/How%20Does%20Superhuman%20Charge%20%2430%20a%20Month%20for%20Email%20When%20Gmail%20Is%20Free.md) (This Week in Startups, 1 h 27 min) · [source](https://www.youtube.com/watch?v=IdYGpiRZIgg)
+- [How Do I Build a UGC Creator Program for My App From Scratch?](library/ads-and-lead-gen/How%20Do%20I%20Build%20a%20UGC%20Creator%20Program%20for%20My%20App%20From%20Scratch.md) (Starter Story Build, 15 min 24 s) · [source](https://www.youtube.com/watch?v=dqEmcgs1KkU)
+
+## Steven Cravotta (1)
+
+- [Why Do Customers Who Love My Product Still Leave?](library/product-growth/Why%20Do%20Customers%20Who%20Love%20My%20Product%20Still%20Leave.md) (Steven Cravotta, 14 min 26 s) · [source](https://www.youtube.com/watch?v=HUOS1P2nRzI)
+
+## Superhuman HQ (1)
+
+- [Why Rebuild a Feature Every Competitor Already Has?](library/product-growth/Why%20Rebuild%20a%20Feature%20Every%20Competitor%20Already%20Has.md) (Superhuman HQ, 19 min 54 s) · [source](https://www.youtube.com/watch?v=bYOa0HPC6jQ)
+
+## Talks With Dasha (1)
+
+- [How Do You Tell When Product Market Fit Is Slipping?](library/product-growth/How%20Do%20You%20Tell%20When%20Product%20Market%20Fit%20Is%20Slipping.md) (Talks With Dasha, 51 min 55 s) · [source](https://www.youtube.com/watch?v=zF7TvBgYd1k)
 
 ## Tim Luong (1)
 
@@ -266,3 +298,7 @@ Every note, grouped by who made the original.
 ## iThemes Media (1)
 
 - [10 Keys to Great Landing Pages](library/copywriting/10%20Keys%20to%20Great%20Landing%20Pages%20-%20iThemes.md) (iThemes Media)
+
+## speedrun (1)
+
+- [How Do You Build a Startup Story Investors and Co-Founders Cannot Poke Holes In?](library/brand-and-positioning/How%20Do%20You%20Build%20a%20Startup%20Story%20Investors%20and%20Co-Founders%20Cannot%20Poke%20Holes%20In.md) (speedrun, 53 min 50 s) · [source](https://www.youtube.com/watch?v=D2OWebDWFBI)

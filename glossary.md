@@ -206,3 +206,93 @@ A test for any important decision: name one reason that would justify it on its 
 
 - **From the video:** "for important decisions, you should be able to identify one reason that on its own supports the decision."
 - **Example:** a team wants to build a feature for five reasons. Asked "if only this one were true, would we still build it?", they say yes to only one: three large customers will leave without it. That is the SDR. If they had said no to all five, the feature should wait.
+
+### Highest expectation customer (HXC)
+The most demanding person in your target market: they enjoy your product for its main benefit, and others look up to them as clever or insightful. Build and market for them, and the people who copy them follow. The term comes from Julie Supan, who ran early marketing at Dropbox and Airbnb.
+
+- **From the video:** "The highest expectation customer is the most discerning person within your target demographic."
+- **Example:** filter your product market fit survey to the users who would be "very disappointed" without you, and read how they describe the person who would benefit most. Superhuman's answers described a busy executive who sends up to 80 emails on a busy day.
+
+### Rule of 72
+A quick way to see how long something takes to double: divide 72 by the growth rate per period. The answer is the number of periods.
+
+- **From the video:** "divide 72 by 10, you get 7.2... if you're growing 10% month over month, in 7.2 months" you double.
+- **Example:** revenue growing 8% a month doubles in about 9 months (72 / 8). Growing 3% a month, it takes about 24 months.
+
+### UGC: User-Generated Content
+Short videos that look like they were made by an ordinary user, not a brand. In app marketing it usually means paid creators posting on their own TikTok or Instagram accounts, often copying a hook format that already went viral.
+
+- **From the video:** "it's just like your classic, you know, high volume UGC engine, just, you know, operating, you know, at scale with a lot of creators."
+- **Example:** a founder pays 20 creators $1 per 1,000 views to each post one video a day showing the app in a format the founder has already tested on their own account.
+
+### Cold start problem
+A network app is useless until enough people are on it, so the first users find nobody and leave. The name comes from Andrew Chen's book *The Cold Start Problem*. Common fixes: start in one place, build a waitlist so many people arrive on the same day, or make the app work with very few users.
+
+- **From the video:** "with the app like this, you kind of have to have the critical mass on day one... because if you don't, it's like a revolving door."
+- **Example:** a meetup app launches to a 12,000 person waitlist at once instead of trickling in, so the biggest cities each have 10 to 20 users on day one.
+
+### Prosumer
+A power user who has plenty of money to spend but no time to work out new tools. Prosumers will pay a premium for something that saves them time, as long as it works without effort.
+
+- **From the video:** "A prosumer is a power user, but with none of the time of the power user and all of the economic agency of the power user."
+- **Example:** a founder who gets 300 emails a day will not read a help guide for a free app, but will pay $30 a month for one that a specialist sets up for them in half an hour.
+
+### Law of shitty metrics
+An idea from Andrew Chen: any good number gets worse over time. Marketing channels wear out, and as a product reaches newer, less eager kinds of users, scores like product market fit drift down.
+
+- **From the video:** "if I can generalize his idea, generally any good metric comes down over time."
+- **Example:** a product's "very disappointed" score is 58% among early users who loved its speed. Two years later, after reaching salespeople who care more about integrations, it is 47%. The product did not get worse; the audience changed.
+
+### Founder market fit
+The market and product a founder is better placed to win than almost anyone else, because of their experience, reputation or past work. Money and hires come easily because the story already makes sense.
+
+- **From the video:** "Just as much as there is product market fit, there is founder market fit."
+- **Example:** a founder who sold a popular email add-on starts an email app. Investors and candidates already know their record in email, so the round fills and people want to join.
+
+### MMP: Mobile Measurement Partner
+A tool that tells an app which ad or video each install came from, across Meta, TikTok, Google and the rest. AppsFlyer, Adjust and Branch are common ones. Without one, an app running ads on several networks cannot tell which ad is paying off.
+
+- **From the video:** "we track the installs without the need of an MMP."
+- **Example:** an app runs 40 ads on Meta and TikTok and gets 2,000 installs. The MMP reports that 600 came from one TikTok video, so that video gets more budget.
+
+### CPI: Cost Per Install
+What an app pays in ads, on average, for one person to install it. Ad spend divided by installs. It is not the same as CAC (above): many installers never pay.
+
+- **From the video:** "Our cost per install started at $3 and it is already down to $1.21."
+- **Example:** spend $70 in a day and get 35 installs. CPI = $2. If 1 in 20 installers subscribes, CAC is about $40.
+
+### RPM: Revenue Per Mille
+What you earn for every 1,000 views of your content. Revenue from the views divided by views, times 1,000. Compare it with CPM (above): if you pay less per 1,000 views than you earn per 1,000 views, each extra video makes money.
+
+- **From the video:** "your RPM or revenue per thousand views is $4. And if I'm paying $1.50 ... that pays me $4, then I'm ready to scale."
+- **Example:** 600,000 views bring 1,200 installs, 120 payers and $2,400. RPM = $2,400 / 600,000 x 1,000 = $4. A creator charging a $1.50 CPM is profitable.
+
+### Transaction abandoned paywall
+A second paywall, usually with a discount, shown when someone declines or tries to close the first one. It wins back some of the people who said no to the full price.
+
+- **From the video:** "when users decline the initial paywall or try and exit out, just give them another paywall at a discounted rate."
+- **Example:** 1,000 people see the paywall and 50 buy. The 950 who close it see a 40% off offer and 30 more buy, so sales go from 50 to 80.
+
+### Revenue per install
+What an app earns, on average, from each install, counting the people who never pay. Revenue divided by installs. Set it against CPI (above) to see whether paid installs can pay back.
+
+- **From the video:** "you need at least a $3 revenue per install before you can even start to think about meta and scaling on meta."
+- **Example:** 2,000 installs bring in $6,000 over their lifetime. Revenue per install = $3, so a $2 CPI on ads is profitable and a $4 CPI is not.
+
+### Base plus milestone pay
+A way to pay UGC creators: a fixed fee for each video, plus a set bonus when a video passes certain view counts. Views between milestones, and past the top one, earn nothing extra, so the real cost per view is lower than it looks.
+
+- **From the video:** "you pay creators a base rate. And then for every view milestone they hit, maybe it's a hundred K 500 K a million, you pay them bonuses for those milestones."
+- **Example:** $20 per video, then about $60 at 20K views, $200 at 100K, $500 at 500K and $800 at 1M. A video with 900K views earns $20 plus $500.
+
+### Spark ad / partnership ad
+A paid ad that runs a creator's own post from their account, with their name on it, instead of a new ad from the brand's page. TikTok calls these spark ads and Meta calls them partnership ads. The creator has to grant permission, usually with a code.
+
+- **From the video:** "you'll have full reign to basically run those as partnership ads as spark ads through your own ads account."
+- **Example:** a creator's video gets 8 times their normal views and lots of comments asking about the app. The brand asks for the ad code and puts $500 behind that same post.
+
+### Hard paywall
+A paywall that cannot be skipped: the user must start a trial or pay before using the app's main feature. A soft paywall can be closed so the user can look around first.
+
+- **From the video:** "it is a hard paywall because you can't access the core functionality of the app unless you pay."
+- **Example:** an AI photo app shows a skippable paywall in onboarding, lets users browse example results, then shows a hard paywall when they tap send on their first edit.
