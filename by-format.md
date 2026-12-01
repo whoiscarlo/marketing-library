@@ -4,11 +4,15 @@ Every note, grouped by what kind of content it came from.
 
 [Back to the library](README.md)
 
-## Videos (122)
+## Videos (126)
 
 - [Are Alex Hormozi's Skool Games Ads FTC Compliant?](library/ads-and-lead-gen/Are%20Alex%20Hormozi%27s%20Skool%20Games%20Ads%20FTC%20Compliant.md) (Alex Hormozi, 15 min 1 s)
+- [How Did a Personality Quiz Funnel Turn $131K of Ads Into $328K?](library/ads-and-lead-gen/How%20Did%20a%20Personality%20Quiz%20Funnel%20Turn%20%24131K%20of%20Ads%20Into%20%24328K.md) (Kai, 1 min 57 s)
 - [How Did Cal AI Grow Past $2M a Month Once Influencers Topped Out?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Grow%20Past%20%242M%20a%20Month%20Once%20Influencers%20Topped%20Out.md) (Brett Malinowski, 64 min 24 s) · [source](https://www.youtube.com/watch?v=5fQ-JyHggBI)
 - [How Do I Build a UGC Creator Program for My App From Scratch?](library/ads-and-lead-gen/How%20Do%20I%20Build%20a%20UGC%20Creator%20Program%20for%20My%20App%20From%20Scratch.md) (Starter Story Build, 15 min 24 s) · [source](https://www.youtube.com/watch?v=dqEmcgs1KkU)
+- [How Do I Get Cheaper Meta Leads After the Andromeda Update?](library/ads-and-lead-gen/How%20Do%20I%20Get%20Cheaper%20Meta%20Leads%20After%20the%20Andromeda%20Update.md) (Kai, 2 min 0 s)
+- [How Do I Turn My Service Framework Into a Quiz Lead Magnet?](library/ads-and-lead-gen/How%20Do%20I%20Turn%20My%20Service%20Framework%20Into%20a%20Quiz%20Lead%20Magnet.md) (Kai, 1 min 49 s)
+- [I Have No Ad Budget. How Do I Start Getting Clients?](library/ads-and-lead-gen/I%20Have%20No%20Ad%20Budget.%20How%20Do%20I%20Start%20Getting%20Clients.md) (Alex Hormozi, 7 min 24 s) · [source](https://www.youtube.com/watch?v=gQlmJ_kARfA)
 - [My Clinic Needs More Patients. How Should I Advertise?](library/ads-and-lead-gen/My%20Clinic%20Needs%20More%20Patients.%20How%20Should%20I%20Advertise.md) (Alex Hormozi, 6 min 59 s) · [source](https://www.youtube.com/watch?v=PfGtBnQPh8s&t=1010s)
 - [My Paid Leads Are Low Quality. What Do I Do?](library/ads-and-lead-gen/My%20Paid%20Leads%20Are%20Low%20Quality.%20What%20Do%20I%20Do.md) (Alex Hormozi, 6 min 10 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=370s)
 - [We're Running Out of Referrals. Where Do Our Next Clients Come From?](library/ads-and-lead-gen/We%27re%20Running%20Out%20of%20Referrals.%20Where%20Do%20Our%20Next%20Clients%20Come%20From.md) (Alex Hormozi, 5 min 39 s) · [source](https://www.youtube.com/watch?v=_6jkAqq97T8&t=1546s)
