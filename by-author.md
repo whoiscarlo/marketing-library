@@ -106,6 +106,15 @@ Every note, grouped by who made the original.
 - [How Do I Find a Brand Name When There Is No Perfect One?](library/brand-and-positioning/How%20Do%20I%20Find%20a%20Brand%20Name%20When%20There%20Is%20No%20Perfect%20One.md) (Reed Words, 44 min 57 s) · [source](https://www.youtube.com/watch?v=roaRQgN9y2c&t=0s)
 - [How Do I Tell My Startup's Story So People Care?](library/brand-and-positioning/How%20Do%20I%20Tell%20My%20Startup%27s%20Story%20So%20People%20Care.md) (Reed Words, 47 min 57 s) · [source](https://www.youtube.com/watch?v=b1XMt4eO6pM&t=0s)
 
+## Superwall (6)
+
+- [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
+- [How Did One Video Format Take an AI Photo App to $300K a Month in 45 Days?](library/content-and-social/How%20Did%20One%20Video%20Format%20Take%20an%20AI%20Photo%20App%20to%20%24300K%20a%20Month%20in%2045%20Days.md) (Superwall, 57 min 23 s) · [source](https://www.youtube.com/watch?v=PFfo4JySptw)
+- [How Do You Get Thousands of Creators Posting for Your App With No Budget?](library/content-and-social/How%20Do%20You%20Get%20Thousands%20of%20Creators%20Posting%20for%20Your%20App%20With%20No%20Budget.md) (Superwall, 56 min 38 s) · [source](https://www.youtube.com/watch?v=qL6e7PPX-lE)
+- [How Does a Solo Founder Run 60 UGC Creators for 44 Million Views a Month?](library/content-and-social/How%20Does%20a%20Solo%20Founder%20Run%2060%20UGC%20Creators%20for%2044%20Million%20Views%20a%20Month.md) (Superwall, 55 min 8 s) · [source](https://www.youtube.com/watch?v=RVnnqTrSKZY)
+- [Who Do You Hire to Scale a UGC Program, and Which Niches Still Work?](library/content-and-social/Who%20Do%20You%20Hire%20to%20Scale%20a%20UGC%20Program%2C%20and%20Which%20Niches%20Still%20Work.md) (Superwall, 53 min 54 s) · [source](https://www.youtube.com/watch?v=SuUJgmbQrVc)
+- [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
+
 ## Unknown (6)
 
 - [How Do I Script a VSL That Breaks Every Objection?](library/copywriting/How%20Do%20I%20Script%20a%20VSL%20That%20Breaks%20Every%20Objection.md) (Unknown, 4 min 25 s) · [source](https://www.youtube.com/watch?v=Qt8flHyIsFk&t=0s)
@@ -114,14 +123,6 @@ Every note, grouped by who made the original.
 - [Is This Change Worth the 20% Drop?](library/mindset/Is%20This%20Change%20Worth%20the%2020%25%20Drop.md) (Unknown, 2 min 40 s)
 - [Should I Add Qualifiers If My Close Rate Is Low?](library/sales/Should%20I%20Add%20Qualifiers%20If%20My%20Close%20Rate%20Is%20Low.md) (Unknown, 7 min 1 s)
 - [How Do I Turn My Audience Into a Real Business?](library/scaling-and-ops/How%20Do%20I%20Turn%20My%20Audience%20Into%20a%20Real%20Business.md) (Unknown, 4 min 22 s) · [source](https://www.youtube.com/watch?v=hpOoEsd4lYM&t=0s)
-
-## Superwall (5)
-
-- [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
-- [How Did One Video Format Take an AI Photo App to $300K a Month in 45 Days?](library/content-and-social/How%20Did%20One%20Video%20Format%20Take%20an%20AI%20Photo%20App%20to%20%24300K%20a%20Month%20in%2045%20Days.md) (Superwall, 57 min 23 s) · [source](https://www.youtube.com/watch?v=PFfo4JySptw)
-- [How Does a Solo Founder Run 60 UGC Creators for 44 Million Views a Month?](library/content-and-social/How%20Does%20a%20Solo%20Founder%20Run%2060%20UGC%20Creators%20for%2044%20Million%20Views%20a%20Month.md) (Superwall, 55 min 8 s) · [source](https://www.youtube.com/watch?v=RVnnqTrSKZY)
-- [Who Do You Hire to Scale a UGC Program, and Which Niches Still Work?](library/content-and-social/Who%20Do%20You%20Hire%20to%20Scale%20a%20UGC%20Program%2C%20and%20Which%20Niches%20Still%20Work.md) (Superwall, 53 min 54 s) · [source](https://www.youtube.com/watch?v=SuUJgmbQrVc)
-- [How Did an AI Note-Taker Reach $6.7M a Year in 18 Months?](library/product-growth/How%20Did%20an%20AI%20Note-Taker%20Reach%20%246.7M%20a%20Year%20in%2018%20Months.md) (Superwall, 52 min 20 s) · [source](https://www.youtube.com/watch?v=E_4gRy4O03w)
 
 ## Russell Brunson (4)
 

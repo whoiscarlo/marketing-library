@@ -133,12 +133,13 @@ Every note, grouped by what kind of content it came from.
 - [We Do $3.5M a Year. How Do I Break the Glass Ceiling?](library/scaling-and-ops/We%20Do%20%243.5M%20a%20Year.%20How%20Do%20I%20Break%20the%20Glass%20Ceiling.md) (Alex Hormozi, 10 min 7 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=1341s)
 - [We'll Do $80M This Year but Margins Fell to 2%. Should We Keep Scaling?](library/scaling-and-ops/We%27ll%20Do%20%2480M%20This%20Year%20but%20Margins%20Fell%20to%202%25.%20Should%20We%20Keep%20Scaling.md) (Alex Hormozi, 3 min 37 s) · [source](https://www.youtube.com/watch?v=30uCxR1Q63I&t=840s)
 
-## Podcasts (14)
+## Podcasts (15)
 
 - [How Did Cal AI Scale Influencer Marketing to $60M a Year?](library/ads-and-lead-gen/How%20Did%20Cal%20AI%20Scale%20Influencer%20Marketing%20to%20%2460M%20a%20Year.md) (Superwall, 51 min 43 s) · [source](https://www.youtube.com/watch?v=l0vswWcGmMs)
 - [What Are You Actually Paying For With UGC, Influencers and Paid Ads?](library/ads-and-lead-gen/What%20Are%20You%20Actually%20Paying%20For%20With%20UGC%2C%20Influencers%20and%20Paid%20Ads.md) (App Leaders by Adapty, 50 min 41 s) · [source](https://www.youtube.com/watch?v=OxE79rpGioI)
 - [Which Creators Will Actually Sell My App?](library/ads-and-lead-gen/Which%20Creators%20Will%20Actually%20Sell%20My%20App.md) (Sub Club by RevenueCat, 1 h 9 min 34 s) · [source](https://www.youtube.com/watch?v=22wFjjVyXUI)
 - [How Did One Video Format Take an AI Photo App to $300K a Month in 45 Days?](library/content-and-social/How%20Did%20One%20Video%20Format%20Take%20an%20AI%20Photo%20App%20to%20%24300K%20a%20Month%20in%2045%20Days.md) (Superwall, 57 min 23 s) · [source](https://www.youtube.com/watch?v=PFfo4JySptw)
+- [How Do You Get Thousands of Creators Posting for Your App With No Budget?](library/content-and-social/How%20Do%20You%20Get%20Thousands%20of%20Creators%20Posting%20for%20Your%20App%20With%20No%20Budget.md) (Superwall, 56 min 38 s) · [source](https://www.youtube.com/watch?v=qL6e7PPX-lE)
 - [How Does a Solo Founder Run 60 UGC Creators for 44 Million Views a Month?](library/content-and-social/How%20Does%20a%20Solo%20Founder%20Run%2060%20UGC%20Creators%20for%2044%20Million%20Views%20a%20Month.md) (Superwall, 55 min 8 s) · [source](https://www.youtube.com/watch?v=RVnnqTrSKZY)
 - [Who Do You Hire to Scale a UGC Program, and Which Niches Still Work?](library/content-and-social/Who%20Do%20You%20Hire%20to%20Scale%20a%20UGC%20Program%2C%20and%20Which%20Niches%20Still%20Work.md) (Superwall, 53 min 54 s) · [source](https://www.youtube.com/watch?v=SuUJgmbQrVc)
 - [How Do You Get College Students to Pay $129 a Year for an App?](library/offers-and-pricing/How%20Do%20You%20Get%20College%20Students%20to%20Pay%20%24129%20a%20Year%20for%20an%20App.md) (RevenueCat (Sub Club podcast), 65 min 28 s) · [source](https://www.youtube.com/watch?v=Wg70HlO-5gY)
